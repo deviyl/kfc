@@ -1,102 +1,8 @@
 {
   "users": {
-    "3618740": {
-      "name": "Jon_M",
-      "checkedAt": 1795906805,
-      "suggestions": [
-        {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 1,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 83,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 18
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 83,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 18
-            },
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 80,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 15
-            },
-            {
-              "roleLabel": "Imitator #2",
-              "passRate": 80,
-              "requiredRate": 70,
-              "weight": 27.46467248,
-              "margin": 10
-            },
-            {
-              "roleLabel": "Imitator #3",
-              "passRate": 80,
-              "requiredRate": 75,
-              "weight": 41.32194207,
-              "margin": 5
-            }
-          ],
-          "topMargin": 18
-        },
-        {
-          "crimeId": 2534981,
-          "crimeName": "Market Forces",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Lookout",
-              "passRate": 77,
-              "requiredRate": 65,
-              "weight": 16.36647471,
-              "margin": 12
-            },
-            {
-              "roleLabel": "Arsonist",
-              "passRate": 73,
-              "requiredRate": 65,
-              "weight": 4.456390991,
-              "margin": 8
-            },
-            {
-              "roleLabel": "Muscle",
-              "passRate": 76,
-              "requiredRate": 70,
-              "weight": 22.54604208,
-              "margin": 6
-            },
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 74,
-              "requiredRate": 70,
-              "weight": 29.4020952,
-              "margin": 4
-            },
-            {
-              "roleLabel": "Negotiator",
-              "passRate": 72,
-              "requiredRate": 70,
-              "weight": 27.22899702,
-              "margin": 2
-            }
-          ],
-          "topMargin": 12
-        }
-      ]
-    },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1795906805,
+      "checkedAt": 1795910406,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -287,7 +193,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1795906805,
+      "checkedAt": 1795910406,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -478,7 +384,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1795906805,
+      "checkedAt": 1795910406,
       "suggestions": [
         {
           "crimeId": 2468761,
@@ -615,47 +521,8 @@
           "topMargin": 17
         }
       ]
-    },
-    "4539663": {
-      "name": "lilypadprincess",
-      "checkedAt": 1795906805,
-      "suggestions": [
-        {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 1,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 65,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 0
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 65,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 0
-            }
-          ],
-          "topMargin": 0
-        }
-      ]
-    },
-    "4541781": {
-      "name": "FaeBreaker",
-      "checkedAt": 1795906805,
-      "suggestions": []
-    },
-    "4564957": {
-      "name": "Ki-Ou",
-      "checkedAt": 1795906805,
-      "suggestions": []
     }
   },
-  "generatedAt": 1795906806,
-  "generatedAtUTC": "Sat, 28 Nov 2026 23:00 TCT"
+  "generatedAt": 1795910432,
+  "generatedAtUTC": "Sun, 29 Nov 2026 00:00 TCT"
 }
