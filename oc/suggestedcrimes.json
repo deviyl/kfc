@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -96,7 +96,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -157,6 +157,22 @@
             }
           ],
           "topMargin": 14
+        },
+        {
+          "crimeId": 2516476,
+          "crimeName": "Stage Fright",
+          "difficulty": 4,
+          "filledCount": 5,
+          "roles": [
+            {
+              "roleLabel": "Sniper",
+              "passRate": 90,
+              "requiredRate": 75,
+              "weight": 46.30221086,
+              "margin": 15
+            }
+          ],
+          "topMargin": 15
         },
         {
           "crimeId": 2516477,
@@ -287,7 +303,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -348,6 +364,22 @@
             }
           ],
           "topMargin": 10
+        },
+        {
+          "crimeId": 2516476,
+          "crimeName": "Stage Fright",
+          "difficulty": 4,
+          "filledCount": 5,
+          "roles": [
+            {
+              "roleLabel": "Sniper",
+              "passRate": 87,
+              "requiredRate": 75,
+              "weight": 46.30221086,
+              "margin": 12
+            }
+          ],
+          "topMargin": 12
         },
         {
           "crimeId": 2516477,
@@ -478,7 +510,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": [
         {
           "crimeId": 2468761,
@@ -618,7 +650,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -647,15 +679,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1795942805,
+      "checkedAt": 1795946405,
       "suggestions": []
     }
   },
-  "generatedAt": 1795942806,
-  "generatedAtUTC": "Sun, 29 Nov 2026 09:00 TCT"
+  "generatedAt": 1795946406,
+  "generatedAtUTC": "Sun, 29 Nov 2026 10:00 TCT"
 }
