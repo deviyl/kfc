@@ -10,7 +10,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795919520,
-            "relative": "19 minutes ago"
+            "relative": "28 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -30,7 +30,7 @@
           "id": 2741991,
           "name": "MaxNoggins",
           "level": 100,
-          "days_in_faction": 663,
+          "days_in_faction": 664,
           "last_action": {
             "status": "Offline",
             "timestamp": 1795915525,
@@ -57,8 +57,8 @@
           "days_in_faction": 1290,
           "last_action": {
             "status": "Idle",
-            "timestamp": 1795918976,
-            "relative": "28 minutes ago"
+            "timestamp": 1795920951,
+            "relative": "4 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -152,16 +152,16 @@
           "level": 32,
           "days_in_faction": 97,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1795920436,
+            "status": "Idle",
+            "timestamp": 1795920968,
             "relative": "3 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 15 mins ",
+            "details": "Attacked by Bluntyboy",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1795922110
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -250,7 +250,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795910140,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
             "description": "In Switzerland",
@@ -320,9 +320,9 @@
           "level": 68,
           "days_in_faction": 286,
           "last_action": {
-            "status": "Online",
+            "status": "Idle",
             "timestamp": 1795920602,
-            "relative": "0 minutes ago"
+            "relative": "10 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -418,7 +418,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795920009,
-            "relative": "10 minutes ago"
+            "relative": "19 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -464,7 +464,7 @@
           "level": 42,
           "days_in_faction": 250,
           "last_action": {
-            "status": "Idle",
+            "status": "Offline",
             "timestamp": 1795914796,
             "relative": "1 hour ago"
           },
@@ -490,15 +490,16 @@
           "days_in_faction": 40,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795916514,
-            "relative": "1 hour ago"
+            "timestamp": 1795920973,
+            "relative": "3 minutes ago"
           },
           "status": {
-            "description": "Okay",
+            "description": "Traveling from Torn to Argentina",
             "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -563,7 +564,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795918072,
-            "relative": "43 minutes ago"
+            "relative": "52 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -587,7 +588,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795917240,
-            "relative": "57 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -610,15 +611,15 @@
           "days_in_faction": 58,
           "last_action": {
             "status": "Online",
-            "timestamp": 1795920658,
-            "relative": "0 minutes ago"
+            "timestamp": 1795921059,
+            "relative": "2 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 16 mins ",
+            "details": "Choked out by Leslie",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1795922210
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -708,7 +709,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795906346,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -732,10 +733,10 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1795920201,
-            "relative": "7 minutes ago"
+            "relative": "16 minutes ago"
           },
           "status": {
-            "description": "In hospital for 22 mins ",
+            "description": "In hospital for 13 mins ",
             "details": "Lost to whitebear2333",
             "state": "Hospital",
             "color": "red",
@@ -874,7 +875,7 @@
                 "outcome": null,
                 "id": 3896093,
                 "joined_at": 1795868582,
-                "progress": 60.28,
+                "progress": 60.91,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 15
@@ -962,7 +963,7 @@
                 "outcome": null,
                 "id": 2741991,
                 "joined_at": 1795867231,
-                "progress": 61.84,
+                "progress": 62.47,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 91
@@ -1126,7 +1127,7 @@
                 "outcome": null,
                 "id": 3251423,
                 "joined_at": 1795867453,
-                "progress": 61.58,
+                "progress": 62.21,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 86
@@ -1322,7 +1323,7 @@
                 "outcome": null,
                 "id": 3618740,
                 "joined_at": 1795883712,
-                "progress": 42.77,
+                "progress": 43.39,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 83
@@ -1458,7 +1459,7 @@
                 "outcome": null,
                 "id": 4530424,
                 "joined_at": 1795901965,
-                "progress": 21.64,
+                "progress": 22.27,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 74
@@ -1512,7 +1513,7 @@
                 "outcome": null,
                 "id": 4564957,
                 "joined_at": 1795912293,
-                "progress": 9.69,
+                "progress": 10.31,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 71
@@ -1609,7 +1610,7 @@
                 "outcome": null,
                 "id": 3562619,
                 "joined_at": 1795791233,
-                "progress": 61.39,
+                "progress": 62.02,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 82
@@ -1727,7 +1728,7 @@
                 "outcome": null,
                 "id": 3796175,
                 "joined_at": 1795783438,
-                "progress": 15.44,
+                "progress": 16.07,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 88
@@ -1891,7 +1892,7 @@
                 "outcome": null,
                 "id": 4420730,
                 "joined_at": 1795817316,
-                "progress": 21.13,
+                "progress": 21.76,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 80
@@ -1983,7 +1984,7 @@
                 "outcome": null,
                 "id": 3163147,
                 "joined_at": 1795803877,
-                "progress": 48.01,
+                "progress": 48.64,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 94
@@ -13894,6 +13895,6 @@
       }
     }
   },
-  "savedAt": 1795920661,
-  "savedAtUTC": "Sun, 29 Nov 2026 02:51 TCT"
+  "savedAt": 1795921204,
+  "savedAtUTC": "Sun, 29 Nov 2026 03:00 TCT"
 }
