@@ -2,8 +2,24 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": [
+        {
+          "crimeId": 2506427,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 5,
+          "roles": [
+            {
+              "roleLabel": "Imitator #1",
+              "passRate": 80,
+              "requiredRate": 65,
+              "weight": 9.394999578,
+              "margin": 15
+            }
+          ],
+          "topMargin": 15
+        },
         {
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
@@ -96,7 +112,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -212,6 +228,22 @@
           "topMargin": 25
         },
         {
+          "crimeId": 2506427,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 5,
+          "roles": [
+            {
+              "roleLabel": "Imitator #1",
+              "passRate": 93,
+              "requiredRate": 65,
+              "weight": 9.394999578,
+              "margin": 28
+            }
+          ],
+          "topMargin": 28
+        },
+        {
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
@@ -303,7 +335,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": [
         {
           "crimeId": 2534982,
@@ -419,6 +451,22 @@
           "topMargin": 21
         },
         {
+          "crimeId": 2506427,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 5,
+          "roles": [
+            {
+              "roleLabel": "Imitator #1",
+              "passRate": 90,
+              "requiredRate": 65,
+              "weight": 9.394999578,
+              "margin": 25
+            }
+          ],
+          "topMargin": 25
+        },
+        {
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
@@ -510,7 +558,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": [
         {
           "crimeId": 2468761,
@@ -650,7 +698,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -679,15 +727,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1795946405,
+      "checkedAt": 1795950005,
       "suggestions": []
     }
   },
-  "generatedAt": 1795946406,
-  "generatedAtUTC": "Sun, 29 Nov 2026 10:00 TCT"
+  "generatedAt": 1795950008,
+  "generatedAtUTC": "Sun, 29 Nov 2026 11:00 TCT"
 }
