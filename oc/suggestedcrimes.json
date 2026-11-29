@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": [
         {
           "crimeId": 2506427,
@@ -79,10 +79,10 @@
             },
             {
               "roleLabel": "Arsonist",
-              "passRate": 73,
+              "passRate": 74,
               "requiredRate": 65,
               "weight": 4.456390991,
-              "margin": 8
+              "margin": 9
             },
             {
               "roleLabel": "Muscle",
@@ -112,13 +112,13 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": [
         {
           "crimeId": 2534982,
           "crimeName": "Counter Offer",
           "difficulty": 5,
-          "filledCount": 2,
+          "filledCount": 3,
           "roles": [
             {
               "roleLabel": "Hacker",
@@ -126,13 +126,6 @@
               "requiredRate": 65,
               "weight": 12.1275068,
               "margin": 22
-            },
-            {
-              "roleLabel": "Looter",
-              "passRate": 86,
-              "requiredRate": 65,
-              "weight": 6.998750427,
-              "margin": 21
             },
             {
               "roleLabel": "Robber",
@@ -335,21 +328,14 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": [
         {
           "crimeId": 2534982,
           "crimeName": "Counter Offer",
           "difficulty": 5,
-          "filledCount": 2,
+          "filledCount": 3,
           "roles": [
-            {
-              "roleLabel": "Looter",
-              "passRate": 85,
-              "requiredRate": 65,
-              "weight": 6.998750427,
-              "margin": 20
-            },
             {
               "roleLabel": "Hacker",
               "passRate": 82,
@@ -365,7 +351,7 @@
               "margin": 7
             }
           ],
-          "topMargin": 20
+          "topMargin": 17
         },
         {
           "crimeId": 2534983,
@@ -558,7 +544,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": [
         {
           "crimeId": 2468761,
@@ -698,7 +684,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -727,15 +713,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1795953605,
+      "checkedAt": 1795957206,
       "suggestions": []
     }
   },
-  "generatedAt": 1795953606,
-  "generatedAtUTC": "Sun, 29 Nov 2026 12:00 TCT"
+  "generatedAt": 1795957208,
+  "generatedAtUTC": "Sun, 29 Nov 2026 13:00 TCT"
 }
