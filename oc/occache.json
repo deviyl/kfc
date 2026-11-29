@@ -10,7 +10,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795946588,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -34,7 +34,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1795949970,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -58,7 +58,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795949460,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -82,7 +82,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1795947403,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -104,9 +104,9 @@
           "level": 75,
           "days_in_faction": 453,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1795953529,
-            "relative": "1 minute ago"
+            "status": "Offline",
+            "timestamp": 1795955862,
+            "relative": "22 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -130,7 +130,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795928930,
-            "relative": "6 hours ago"
+            "relative": "7 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -150,11 +150,11 @@
           "id": 3562619,
           "name": "Postman_",
           "level": 89,
-          "days_in_faction": 670,
+          "days_in_faction": 671,
           "last_action": {
             "status": "Offline",
             "timestamp": 1795898911,
-            "relative": "15 hours ago"
+            "relative": "16 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -167,7 +167,7 @@
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -178,7 +178,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795935377,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -201,8 +201,8 @@
           "days_in_faction": 638,
           "last_action": {
             "status": "Idle",
-            "timestamp": 1795952259,
-            "relative": "22 minutes ago"
+            "timestamp": 1795953840,
+            "relative": "56 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -221,19 +221,20 @@
         {
           "id": 3618740,
           "name": "Jon_M",
-          "level": 32,
+          "level": 33,
           "days_in_faction": 69,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795948298,
-            "relative": "1 hour ago"
+            "timestamp": 1795955178,
+            "relative": "33 minutes ago"
           },
           "status": {
-            "description": "Okay",
+            "description": "Traveling from Torn to Switzerland",
             "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "airliner"
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -250,7 +251,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1795946691,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -263,7 +264,7 @@
           "position": "Back of house with api",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -274,7 +275,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795929447,
-            "relative": "6 hours ago"
+            "relative": "7 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -287,7 +288,7 @@
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -298,7 +299,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1795933111,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -322,7 +323,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795931567,
-            "relative": "6 hours ago"
+            "relative": "7 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -344,9 +345,9 @@
           "level": 69,
           "days_in_faction": 382,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1795951632,
-            "relative": "32 minutes ago"
+            "status": "Offline",
+            "timestamp": 1795955189,
+            "relative": "33 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -369,8 +370,8 @@
           "days_in_faction": 312,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795952249,
-            "relative": "22 minutes ago"
+            "timestamp": 1795956251,
+            "relative": "15 minutes ago"
           },
           "status": {
             "description": "Traveling from Switzerland to Torn",
@@ -395,7 +396,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795912104,
-            "relative": "11 hours ago"
+            "relative": "12 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -419,7 +420,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795934602,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -441,16 +442,17 @@
           "level": 37,
           "days_in_faction": 41,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1795953438,
-            "relative": "2 minutes ago"
+            "status": "Offline",
+            "timestamp": 1795955517,
+            "relative": "28 minutes ago"
           },
           "status": {
-            "description": "Okay",
+            "description": "Traveling from Torn to Argentina",
             "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -466,8 +468,8 @@
           "days_in_faction": 111,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795943513,
-            "relative": "2 hours ago"
+            "timestamp": 1795956432,
+            "relative": "12 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -490,8 +492,8 @@
           "days_in_faction": 80,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795953176,
-            "relative": "7 minutes ago"
+            "timestamp": 1795955859,
+            "relative": "22 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -515,7 +517,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795935297,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -539,7 +541,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795923600,
-            "relative": "8 hours ago"
+            "relative": "9 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -563,7 +565,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795951376,
-            "relative": "37 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -586,8 +588,8 @@
           "days_in_faction": 49,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1795952164,
-            "relative": "23 minutes ago"
+            "timestamp": 1795955532,
+            "relative": "27 minutes ago"
           },
           "status": {
             "description": "Traveling from Japan to Torn",
@@ -611,15 +613,15 @@
           "days_in_faction": 58,
           "last_action": {
             "status": "Idle",
-            "timestamp": 1795950073,
-            "relative": "58 minutes ago"
+            "timestamp": 1795956058,
+            "relative": "19 minutes ago"
           },
           "status": {
-            "description": "In hospital for 19 mins ",
-            "details": "Severe emesis following Ipecac Syrup ingestion",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1795954764
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -636,15 +638,14 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795943777,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
-            "description": "Traveling from South Africa to Torn",
+            "description": "Okay",
             "details": null,
-            "state": "Traveling",
-            "color": "blue",
-            "until": null,
-            "plane_image_type": "light_aircraft"
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Front of House",
@@ -661,7 +662,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795949749,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -685,7 +686,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795948036,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -709,7 +710,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795940387,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -733,7 +734,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1795942812,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -826,7 +827,7 @@
                 "outcome": null,
                 "id": 3896093,
                 "joined_at": 1795868582,
-                "progress": 98.4,
+                "progress": 100,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 15
@@ -914,7 +915,7 @@
                 "outcome": null,
                 "id": 2741991,
                 "joined_at": 1795867231,
-                "progress": 99.97,
+                "progress": 100,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 91
@@ -935,7 +936,7 @@
                 "outcome": null,
                 "id": 2939779,
                 "joined_at": 1795867239,
-                "progress": 0,
+                "progress": 4.13,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 86
@@ -1014,7 +1015,7 @@
           "created_at": 1795867214,
           "planning_at": 1795867453,
           "executed_at": null,
-          "ready_at": 1796040253,
+          "ready_at": 1796126653,
           "expired_at": 1796472014,
           "slots": [
             {
@@ -1042,10 +1043,16 @@
               "item_requirement": {
                 "id": 1429,
                 "is_reusable": false,
-                "is_available": false
+                "is_available": true
               },
-              "user": null,
-              "checkpoint_pass_rate": 0
+              "user": {
+                "outcome": null,
+                "id": 3913421,
+                "joined_at": 1795955207,
+                "progress": 0,
+                "item_outcome": null
+              },
+              "checkpoint_pass_rate": 85
             },
             {
               "position": "Hacker",
@@ -1078,7 +1085,7 @@
                 "outcome": null,
                 "id": 3251423,
                 "joined_at": 1795867453,
-                "progress": 99.71,
+                "progress": 100,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 86
@@ -1099,14 +1106,14 @@
                 "outcome": null,
                 "id": 3993903,
                 "joined_at": 1795868530,
-                "progress": 0,
+                "progress": 3.88,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 73
             }
           ],
           "rewards": null,
-          "overallPassRate": 77.8
+          "overallPassRate": 78.8
         },
         {
           "id": 2534981,
@@ -1274,7 +1281,7 @@
                 "outcome": null,
                 "id": 3618740,
                 "joined_at": 1795883712,
-                "progress": 80.89,
+                "progress": 85.06,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 83
@@ -1410,7 +1417,7 @@
                 "outcome": null,
                 "id": 4530424,
                 "joined_at": 1795901965,
-                "progress": 59.77,
+                "progress": 63.93,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 74
@@ -1464,7 +1471,7 @@
                 "outcome": null,
                 "id": 4564957,
                 "joined_at": 1795912293,
-                "progress": 47.81,
+                "progress": 51.98,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 71
@@ -1504,98 +1511,6 @@
           ],
           "rewards": null,
           "overallPassRate": 76.8
-        },
-        {
-          "id": 2516479,
-          "previous_crime_id": null,
-          "name": "Sneaky Git Grab",
-          "difficulty": 6,
-          "status": "Planning",
-          "created_at": 1795522411,
-          "planning_at": 1795608418,
-          "executed_at": null,
-          "ready_at": 1795954018,
-          "expired_at": 1796127211,
-          "slots": [
-            {
-              "position": "Imitator",
-              "position_info": {
-                "id": "P1",
-                "label": "Imitator",
-                "number": 1
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": null,
-                "id": 3722358,
-                "joined_at": 1795733115,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 78
-            },
-            {
-              "position": "Pickpocket",
-              "position_info": {
-                "id": "P2",
-                "label": "Pickpocket",
-                "number": 1
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": null,
-                "id": 3913421,
-                "joined_at": 1795608418,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 72
-            },
-            {
-              "position": "Hacker",
-              "position_info": {
-                "id": "P3",
-                "label": "Hacker",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 71,
-                "is_reusable": false,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3562619,
-                "joined_at": 1795791233,
-                "progress": 99.52,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 82
-            },
-            {
-              "position": "Techie",
-              "position_info": {
-                "id": "P4",
-                "label": "Techie",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 579,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3774090,
-                "joined_at": 1795611782,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 67
-            }
-          ],
-          "rewards": null,
-          "overallPassRate": 73.6
         },
         {
           "id": 2516477,
@@ -1685,7 +1600,7 @@
                 "outcome": null,
                 "id": 3796175,
                 "joined_at": 1795783438,
-                "progress": 53.57,
+                "progress": 57.73,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 88
@@ -1837,7 +1752,7 @@
                 "outcome": null,
                 "id": 4420730,
                 "joined_at": 1795817316,
-                "progress": 59.25,
+                "progress": 63.42,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 80
@@ -1929,7 +1844,7 @@
                 "outcome": null,
                 "id": 3163147,
                 "joined_at": 1795803877,
-                "progress": 86.14,
+                "progress": 90.3,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 94
@@ -1986,6 +1901,113 @@
     },
     "completedData": {
       "crimes": [
+        {
+          "id": 2516479,
+          "previous_crime_id": null,
+          "name": "Sneaky Git Grab",
+          "difficulty": 6,
+          "status": "Successful",
+          "created_at": 1795522411,
+          "planning_at": 1795608418,
+          "executed_at": 1795954028,
+          "ready_at": 1795954018,
+          "expired_at": 1796127211,
+          "slots": [
+            {
+              "position": "Imitator",
+              "position_info": {
+                "id": "P1",
+                "label": "Imitator",
+                "number": 1
+              },
+              "item_requirement": null,
+              "user": {
+                "outcome": "Successful",
+                "id": 3722358,
+                "joined_at": 1795733115,
+                "progress": 100,
+                "item_outcome": null
+              },
+              "checkpoint_pass_rate": 78
+            },
+            {
+              "position": "Pickpocket",
+              "position_info": {
+                "id": "P2",
+                "label": "Pickpocket",
+                "number": 1
+              },
+              "item_requirement": null,
+              "user": {
+                "outcome": "Successful",
+                "id": 3913421,
+                "joined_at": 1795608418,
+                "progress": 100,
+                "item_outcome": null
+              },
+              "checkpoint_pass_rate": 72
+            },
+            {
+              "position": "Hacker",
+              "position_info": {
+                "id": "P3",
+                "label": "Hacker",
+                "number": 1
+              },
+              "item_requirement": {
+                "id": 71,
+                "is_reusable": false,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Successful",
+                "id": 3562619,
+                "joined_at": 1795791233,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 71,
+                  "item_uid": 22119046777,
+                  "outcome": "used"
+                }
+              },
+              "checkpoint_pass_rate": 82
+            },
+            {
+              "position": "Techie",
+              "position_info": {
+                "id": "P4",
+                "label": "Techie",
+                "number": 1
+              },
+              "item_requirement": {
+                "id": 579,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Successful",
+                "id": 3774090,
+                "joined_at": 1795611782,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 579,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                }
+              },
+              "checkpoint_pass_rate": 67
+            }
+          ],
+          "rewards": {
+            "money": 37826000,
+            "items": [],
+            "respect": 172,
+            "scope": 4,
+            "payout": null
+          }
+        },
         {
           "id": 2506430,
           "previous_crime_id": null,
@@ -13496,118 +13518,6 @@
               "paid_at": 1792321460
             }
           }
-        },
-        {
-          "id": 2316640,
-          "previous_crime_id": null,
-          "name": "Mob Mentality",
-          "difficulty": 1,
-          "status": "Successful",
-          "created_at": 1791881092,
-          "planning_at": 1791881165,
-          "executed_at": 1792226832,
-          "ready_at": 1792226765,
-          "expired_at": 1792485892,
-          "slots": [
-            {
-              "position": "Looter",
-              "position_info": {
-                "id": "P1",
-                "label": "Looter #1",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 568,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": "Successful",
-                "id": 4544379,
-                "joined_at": 1791881165,
-                "progress": 100,
-                "item_outcome": {
-                  "owned_by": "user",
-                  "item_id": 568,
-                  "item_uid": 0,
-                  "outcome": "unused"
-                }
-              },
-              "checkpoint_pass_rate": 72
-            },
-            {
-              "position": "Looter",
-              "position_info": {
-                "id": "P2",
-                "label": "Looter #2",
-                "number": 2
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": "Successful",
-                "id": 4544199,
-                "joined_at": 1791881215,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 50
-            },
-            {
-              "position": "Looter",
-              "position_info": {
-                "id": "P3",
-                "label": "Looter #3",
-                "number": 3
-              },
-              "item_requirement": {
-                "id": 568,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": "Successful",
-                "id": 4539663,
-                "joined_at": 1791914623,
-                "progress": 100,
-                "item_outcome": {
-                  "owned_by": "user",
-                  "item_id": 568,
-                  "item_uid": 0,
-                  "outcome": "unused"
-                }
-              },
-              "checkpoint_pass_rate": 75
-            },
-            {
-              "position": "Looter",
-              "position_info": {
-                "id": "P4",
-                "label": "Looter #4",
-                "number": 4
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": "Successful",
-                "id": 4547784,
-                "joined_at": 1791890636,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 60
-            }
-          ],
-          "rewards": {
-            "money": 888000,
-            "items": [],
-            "respect": 36,
-            "scope": 2,
-            "payout": {
-              "type": "balance",
-              "percentage": 80,
-              "paid_by": 3599627,
-              "paid_at": 1792226932
-            }
-          }
         }
       ],
       "_metadata": {
@@ -13840,6 +13750,6 @@
       }
     }
   },
-  "savedAt": 1795953608,
-  "savedAtUTC": "Sun, 29 Nov 2026 12:00 TCT"
+  "savedAt": 1795957202,
+  "savedAtUTC": "Sun, 29 Nov 2026 13:00 TCT"
 }
