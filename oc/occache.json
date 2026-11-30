@@ -10,7 +10,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1796036492,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -32,9 +32,9 @@
           "level": 100,
           "days_in_faction": 665,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1796046630,
-            "relative": "9 minutes ago"
+            "status": "Offline",
+            "timestamp": 1796049676,
+            "relative": "18 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -58,7 +58,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796041922,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -82,7 +82,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1796031279,
-            "relative": "4 hours ago"
+            "relative": "5 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -106,7 +106,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796029536,
-            "relative": "4 hours ago"
+            "relative": "5 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -130,7 +130,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796041575,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -153,8 +153,8 @@
           "days_in_faction": 672,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796044730,
-            "relative": "41 minutes ago"
+            "timestamp": 1796047863,
+            "relative": "49 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -178,7 +178,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796041433,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Traveling from Torn to China",
@@ -202,8 +202,8 @@
           "days_in_faction": 639,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796045478,
-            "relative": "28 minutes ago"
+            "timestamp": 1796048312,
+            "relative": "41 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -226,8 +226,8 @@
           "days_in_faction": 70,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796034806,
-            "relative": "3 hours ago"
+            "timestamp": 1796050309,
+            "relative": "8 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -250,8 +250,8 @@
           "days_in_faction": 387,
           "last_action": {
             "status": "Online",
-            "timestamp": 1796045771,
-            "relative": "23 minutes ago"
+            "timestamp": 1796050237,
+            "relative": "9 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -274,8 +274,8 @@
           "days_in_faction": 494,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796045454,
-            "relative": "29 minutes ago"
+            "timestamp": 1796049227,
+            "relative": "26 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -298,15 +298,16 @@
           "days_in_faction": 288,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796020044,
-            "relative": "7 hours ago"
+            "timestamp": 1796050023,
+            "relative": "13 minutes ago"
           },
           "status": {
-            "description": "Okay",
+            "description": "Traveling from Torn to Switzerland",
             "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -322,8 +323,8 @@
           "days_in_faction": 99,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796046572,
-            "relative": "10 minutes ago"
+            "timestamp": 1796049490,
+            "relative": "21 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -346,8 +347,8 @@
           "days_in_faction": 383,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796045185,
-            "relative": "33 minutes ago"
+            "timestamp": 1796049500,
+            "relative": "21 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -369,9 +370,9 @@
           "level": 57,
           "days_in_faction": 314,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1796046699,
-            "relative": "8 minutes ago"
+            "status": "Offline",
+            "timestamp": 1796050367,
+            "relative": "7 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -395,7 +396,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796043248,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -419,14 +420,14 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796039149,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
-            "description": "In Switzerland",
-            "details": null,
-            "state": "Abroad",
-            "color": "blue",
-            "until": null
+            "description": "In a Swiss hospital for 13 mins ",
+            "details": "Mugged by someone",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796051632
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -443,15 +444,14 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796044657,
-            "relative": "42 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
-            "description": "Traveling from Torn to Argentina",
+            "description": "In Argentina",
             "details": null,
-            "state": "Traveling",
+            "state": "Abroad",
             "color": "blue",
-            "until": null,
-            "plane_image_type": "light_aircraft"
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -466,12 +466,12 @@
           "level": 39,
           "days_in_faction": 112,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796045637,
-            "relative": "26 minutes ago"
+            "status": "Online",
+            "timestamp": 1796050795,
+            "relative": "0 minutes ago"
           },
           "status": {
-            "description": "Traveling from Torn to South Africa",
+            "description": "Traveling from South Africa to Torn",
             "details": null,
             "state": "Traveling",
             "color": "blue",
@@ -491,16 +491,17 @@
           "level": 32,
           "days_in_faction": 81,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1796045856,
-            "relative": "22 minutes ago"
+            "status": "Offline",
+            "timestamp": 1796050425,
+            "relative": "6 minutes ago"
           },
           "status": {
-            "description": "In a Japanese hospital for 41 mins ",
-            "details": "Severe emesis following Ipecac Syrup ingestion",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796049688
+            "description": "Traveling from Japan to Torn",
+            "details": null,
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -516,8 +517,8 @@
           "days_in_faction": 5,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796045544,
-            "relative": "27 minutes ago"
+            "timestamp": 1796049625,
+            "relative": "19 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -540,8 +541,8 @@
           "days_in_faction": 27,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796046974,
-            "relative": "3 minutes ago"
+            "timestamp": 1796047451,
+            "relative": "55 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -565,7 +566,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796046910,
-            "relative": "4 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -589,7 +590,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796044229,
-            "relative": "49 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Traveling from Torn to Japan",
@@ -612,9 +613,9 @@
           "level": 19,
           "days_in_faction": 59,
           "last_action": {
-            "status": "Idle",
+            "status": "Offline",
             "timestamp": 1796046991,
-            "relative": "3 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -637,15 +638,16 @@
           "days_in_faction": 58,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796039666,
-            "relative": "2 hours ago"
+            "timestamp": 1796050049,
+            "relative": "12 minutes ago"
           },
           "status": {
-            "description": "In United Kingdom",
+            "description": "Traveling from United Kingdom to Torn",
             "details": null,
-            "state": "Abroad",
+            "state": "Traveling",
             "color": "blue",
-            "until": null
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -662,7 +664,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1796045937,
-            "relative": "21 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -685,11 +687,11 @@
           "days_in_faction": 45,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796039166,
-            "relative": "2 hours ago"
+            "timestamp": 1796048112,
+            "relative": "44 minutes ago"
           },
           "status": {
-            "description": "Traveling from Japan to Torn",
+            "description": "Traveling from Torn to Japan",
             "details": null,
             "state": "Traveling",
             "color": "blue",
@@ -710,8 +712,8 @@
           "days_in_faction": 3,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796045635,
-            "relative": "26 minutes ago"
+            "timestamp": 1796049071,
+            "relative": "28 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -835,7 +837,7 @@
                 "outcome": null,
                 "id": 4539663,
                 "joined_at": 1795990180,
-                "progress": 66,
+                "progress": 70.17,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 82
@@ -1005,7 +1007,7 @@
                 "outcome": null,
                 "id": 3599627,
                 "joined_at": 1795867366,
-                "progress": 8.3,
+                "progress": 12.47,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 82
@@ -1166,7 +1168,7 @@
                 "outcome": null,
                 "id": 3913421,
                 "joined_at": 1795955207,
-                "progress": 8.04,
+                "progress": 12.21,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 85
@@ -1496,7 +1498,7 @@
                 "outcome": null,
                 "id": 4548706,
                 "joined_at": 1795910901,
-                "progress": 68.1,
+                "progress": 72.27,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 65
@@ -1571,7 +1573,7 @@
                 "outcome": null,
                 "id": 2418103,
                 "joined_at": 1795912643,
-                "progress": 56.14,
+                "progress": 60.31,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 77
@@ -1774,7 +1776,7 @@
                 "outcome": null,
                 "id": 4191720,
                 "joined_at": 1795810190,
-                "progress": 61.9,
+                "progress": 66.07,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 82
@@ -1898,7 +1900,7 @@
                 "outcome": null,
                 "id": 4487995,
                 "joined_at": 1795830255,
-                "progress": 67.59,
+                "progress": 71.75,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 71
@@ -13792,6 +13794,6 @@
       }
     }
   },
-  "savedAt": 1796047210,
-  "savedAtUTC": "Mon, 30 Nov 2026 14:00 TCT"
+  "savedAt": 1796050803,
+  "savedAtUTC": "Mon, 30 Nov 2026 15:00 TCT"
 }
