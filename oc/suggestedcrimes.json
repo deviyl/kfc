@@ -2,13 +2,13 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": [
         {
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
             {
               "roleLabel": "Looter #1",
@@ -23,13 +23,6 @@
               "requiredRate": 65,
               "weight": -0.0003562738035,
               "margin": 18
-            },
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 80,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 15
             },
             {
               "roleLabel": "Imitator #2",
@@ -70,10 +63,10 @@
             },
             {
               "roleLabel": "Muscle",
-              "passRate": 76,
+              "passRate": 77,
               "requiredRate": 70,
               "weight": 22.54604208,
-              "margin": 6
+              "margin": 7
             },
             {
               "roleLabel": "Enforcer",
@@ -96,7 +89,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -183,15 +176,8 @@
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 28
-            },
             {
               "roleLabel": "Looter #1",
               "passRate": 93,
@@ -271,7 +257,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -330,7 +316,7 @@
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
             {
               "roleLabel": "Looter #1",
@@ -345,13 +331,6 @@
               "requiredRate": 65,
               "weight": -0.0003562738035,
               "margin": 27
-            },
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 90,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 25
             },
             {
               "roleLabel": "Imitator #2",
@@ -418,7 +397,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": [
         {
           "crimeId": 2545886,
@@ -433,22 +412,6 @@
               "weight": 8.512932288,
               "margin": 11
             },
-            {
-              "roleLabel": "Muscle #2",
-              "passRate": 76,
-              "requiredRate": 65,
-              "weight": 8.512771845,
-              "margin": 11
-            }
-          ],
-          "topMargin": 11
-        },
-        {
-          "crimeId": 2531490,
-          "crimeName": "Snow Blind",
-          "difficulty": 4,
-          "filledCount": 0,
-          "roles": [
             {
               "roleLabel": "Muscle #2",
               "passRate": 76,
@@ -530,13 +493,13 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": [
         {
           "crimeId": 2534980,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
             {
               "roleLabel": "Looter #1",
@@ -559,15 +522,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796162406,
+      "checkedAt": 1796166006,
       "suggestions": []
     }
   },
-  "generatedAt": 1796162408,
-  "generatedAtUTC": "Tue, 01 Dec 2026 22:00 TCT"
+  "generatedAt": 1796166008,
+  "generatedAtUTC": "Tue, 01 Dec 2026 23:00 TCT"
 }
