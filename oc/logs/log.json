@@ -11,6 +11,17 @@
           "role": "Assassin",
           "memberStatus": "Hospital"
         }
+      },
+      {
+        "crimeId": 2534982,
+        "crimeName": "Counter Offer",
+        "alert": "Missing Required Item",
+        "timestamp": 1796130011,
+        "details": {
+          "role": "Hacker",
+          "itemId": 70,
+          "itemName": "Polymorphic Virus"
+        }
       }
     ]
   },
@@ -253,6 +264,17 @@
         "details": {
           "role": "Muscle",
           "memberStatus": "Traveling"
+        }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Missing Required Item",
+        "timestamp": 1796130011,
+        "details": {
+          "role": "Imitator #1",
+          "itemId": 643,
+          "itemName": "Construction Helmet"
         }
       }
     ]
