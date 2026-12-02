@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796169610,
+      "checkedAt": 1796173205,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -87,9 +87,177 @@
         }
       ]
     },
+    "3722358": {
+      "name": "Deviyl",
+      "checkedAt": 1796173205,
+      "suggestions": [
+        {
+          "crimeId": 2549770,
+          "crimeName": "Bidding War",
+          "difficulty": 6,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Robber #1",
+              "passRate": 76,
+              "requiredRate": 65,
+              "weight": 7.100963041,
+              "margin": 11
+            },
+            {
+              "roleLabel": "Bomber #1",
+              "passRate": 76,
+              "requiredRate": 65,
+              "weight": 7.846987259,
+              "margin": 11
+            },
+            {
+              "roleLabel": "Bomber #2",
+              "passRate": 76,
+              "requiredRate": 65,
+              "weight": 17.97289051,
+              "margin": 11
+            },
+            {
+              "roleLabel": "Robber #2",
+              "passRate": 76,
+              "requiredRate": 70,
+              "weight": 22.87302433,
+              "margin": 6
+            },
+            {
+              "roleLabel": "Robber #3",
+              "passRate": 76,
+              "requiredRate": 70,
+              "weight": 31.67051915,
+              "margin": 6
+            },
+            {
+              "roleLabel": "Driver",
+              "passRate": 69,
+              "requiredRate": 65,
+              "weight": 12.5356157,
+              "margin": 4
+            }
+          ],
+          "topMargin": 11
+        },
+        {
+          "crimeId": 2534983,
+          "crimeName": "No Reserve",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Engineer",
+              "passRate": 84,
+              "requiredRate": 70,
+              "weight": 31.12279075,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 83,
+              "requiredRate": 70,
+              "weight": 30.50667524,
+              "margin": 13
+            },
+            {
+              "roleLabel": "Techie",
+              "passRate": 86,
+              "requiredRate": 75,
+              "weight": 38.37053402,
+              "margin": 11
+            }
+          ],
+          "topMargin": 14
+        },
+        {
+          "crimeId": 2534980,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 2,
+          "roles": [
+            {
+              "roleLabel": "Looter #1",
+              "passRate": 93,
+              "requiredRate": 65,
+              "weight": 9.394999578,
+              "margin": 28
+            },
+            {
+              "roleLabel": "Looter #2",
+              "passRate": 93,
+              "requiredRate": 65,
+              "weight": -0.0003562738035,
+              "margin": 28
+            },
+            {
+              "roleLabel": "Imitator #2",
+              "passRate": 93,
+              "requiredRate": 70,
+              "weight": 27.46467248,
+              "margin": 23
+            },
+            {
+              "roleLabel": "Imitator #3",
+              "passRate": 93,
+              "requiredRate": 75,
+              "weight": 41.32194207,
+              "margin": 18
+            }
+          ],
+          "topMargin": 28
+        },
+        {
+          "crimeId": 2534981,
+          "crimeName": "Market Forces",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Lookout",
+              "passRate": 91,
+              "requiredRate": 65,
+              "weight": 16.36647471,
+              "margin": 26
+            },
+            {
+              "roleLabel": "Arsonist",
+              "passRate": 89,
+              "requiredRate": 65,
+              "weight": 4.456390991,
+              "margin": 24
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 92,
+              "requiredRate": 70,
+              "weight": 29.4020952,
+              "margin": 22
+            },
+            {
+              "roleLabel": "Negotiator",
+              "passRate": 91,
+              "requiredRate": 70,
+              "weight": 27.22899702,
+              "margin": 21
+            },
+            {
+              "roleLabel": "Muscle",
+              "passRate": 91,
+              "requiredRate": 70,
+              "weight": 22.54604208,
+              "margin": 21
+            }
+          ],
+          "topMargin": 26
+        }
+      ]
+    },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796169610,
+      "checkedAt": 1796173205,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -229,7 +397,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796169610,
+      "checkedAt": 1796173205,
       "suggestions": [
         {
           "crimeId": 2552147,
@@ -357,7 +525,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796169610,
+      "checkedAt": 1796173205,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -386,10 +554,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796169610,
+      "checkedAt": 1796173205,
+      "suggestions": []
+    },
+    "4564957": {
+      "name": "Ki-Ou",
+      "checkedAt": 1796173205,
       "suggestions": []
     }
   },
-  "generatedAt": 1796169636,
-  "generatedAtUTC": "Wed, 02 Dec 2026 00:00 TCT"
+  "generatedAt": 1796173207,
+  "generatedAtUTC": "Wed, 02 Dec 2026 01:00 TCT"
 }
