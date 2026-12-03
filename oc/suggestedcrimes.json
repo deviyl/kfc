@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -82,21 +82,14 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": [
         {
           "crimeId": 2549770,
           "crimeName": "Bidding War",
           "difficulty": 6,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
-            {
-              "roleLabel": "Bomber #1",
-              "passRate": 76,
-              "requiredRate": 65,
-              "weight": 7.846987259,
-              "margin": 11
-            },
             {
               "roleLabel": "Bomber #2",
               "passRate": 76,
@@ -127,6 +120,36 @@
             }
           ],
           "topMargin": 11
+        },
+        {
+          "crimeId": 2559147,
+          "crimeName": "Guardian Ángels",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 88,
+              "requiredRate": 70,
+              "weight": 27.404376861170505,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Engineer",
+              "passRate": 86,
+              "requiredRate": 70,
+              "weight": 30.49309962016114,
+              "margin": 16
+            },
+            {
+              "roleLabel": "Hustler",
+              "passRate": 88,
+              "requiredRate": 75,
+              "weight": 42.10252351813381,
+              "margin": 13
+            }
+          ],
+          "topMargin": 18
         },
         {
           "crimeId": 2534980,
@@ -206,21 +229,14 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": [
         {
           "crimeId": 2549770,
           "crimeName": "Bidding War",
           "difficulty": 6,
-          "filledCount": 1,
+          "filledCount": 2,
           "roles": [
-            {
-              "roleLabel": "Bomber #1",
-              "passRate": 71,
-              "requiredRate": 65,
-              "weight": 7.846987259,
-              "margin": 6
-            },
             {
               "roleLabel": "Bomber #2",
               "passRate": 71,
@@ -230,6 +246,36 @@
             }
           ],
           "topMargin": 6
+        },
+        {
+          "crimeId": 2559147,
+          "crimeName": "Guardian Ángels",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Engineer",
+              "passRate": 84,
+              "requiredRate": 70,
+              "weight": 30.49309962016114,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 82,
+              "requiredRate": 70,
+              "weight": 27.404376861170505,
+              "margin": 12
+            },
+            {
+              "roleLabel": "Hustler",
+              "passRate": 80,
+              "requiredRate": 75,
+              "weight": 42.10252351813381,
+              "margin": 5
+            }
+          ],
+          "topMargin": 14
         },
         {
           "crimeId": 2534980,
@@ -309,7 +355,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": [
         {
           "crimeId": 2556758,
@@ -456,7 +502,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -485,15 +531,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796299205,
+      "checkedAt": 1796302806,
       "suggestions": []
     }
   },
-  "generatedAt": 1796299206,
-  "generatedAtUTC": "Thu, 03 Dec 2026 12:00 TCT"
+  "generatedAt": 1796302808,
+  "generatedAtUTC": "Thu, 03 Dec 2026 13:00 TCT"
 }
