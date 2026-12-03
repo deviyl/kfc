@@ -467,6 +467,18 @@
           "requiredRate": 65,
           "roleWeight": 14.639223669899579
         }
+      },
+      {
+        "crimeId": 2534983,
+        "crimeName": "No Reserve",
+        "alert": "Pass Rate Below Required Threshold",
+        "timestamp": 1796295613,
+        "details": {
+          "role": "Car Thief",
+          "passRate": 66,
+          "requiredRate": 70,
+          "roleWeight": 30.50667524
+        }
       }
     ]
   },
