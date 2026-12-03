@@ -111,6 +111,16 @@
           "role": "Imitator",
           "memberStatus": "Hospital"
         }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796335217,
+        "details": {
+          "role": "Looter #3",
+          "memberStatus": "Hospital"
+        }
       }
     ]
   },
@@ -239,6 +249,16 @@
           "requiredRate": 75,
           "roleWeight": 48.40533937
         }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796335217,
+        "details": {
+          "role": "Looter #1",
+          "memberStatus": "Abroad"
+        }
       }
     ]
   },
@@ -275,6 +295,16 @@
           "role": "Imitator #1",
           "itemId": 643,
           "itemName": "Construction Helmet"
+        }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796335217,
+        "details": {
+          "role": "Imitator #1",
+          "memberStatus": "Hospital"
         }
       }
     ]
@@ -576,6 +606,16 @@
           "role": "Looter",
           "memberStatus": "Traveling"
         }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796335217,
+        "details": {
+          "role": "Imitator #2",
+          "memberStatus": "Traveling"
+        }
       }
     ]
   },
@@ -663,6 +703,16 @@
         "timestamp": 1795143628,
         "details": {
           "role": "Imitator",
+          "memberStatus": "Hospital"
+        }
+      },
+      {
+        "crimeId": 2506427,
+        "crimeName": "Gaslight the Way",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796335217,
+        "details": {
+          "role": "Looter #2",
           "memberStatus": "Hospital"
         }
       }
