@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -82,7 +82,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -118,7 +118,7 @@
           "crimeId": 2559147,
           "crimeName": "Guardian Ángels",
           "difficulty": 5,
-          "filledCount": 0,
+          "filledCount": 1,
           "roles": [
             {
               "roleLabel": "Enforcer",
@@ -126,13 +126,6 @@
               "requiredRate": 70,
               "weight": 27.404376861170505,
               "margin": 18
-            },
-            {
-              "roleLabel": "Engineer",
-              "passRate": 86,
-              "requiredRate": 70,
-              "weight": 30.49309962016114,
-              "margin": 16
             },
             {
               "roleLabel": "Hustler",
@@ -222,21 +215,14 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": [
         {
           "crimeId": 2559147,
           "crimeName": "Guardian Ángels",
           "difficulty": 5,
-          "filledCount": 0,
+          "filledCount": 1,
           "roles": [
-            {
-              "roleLabel": "Engineer",
-              "passRate": 84,
-              "requiredRate": 70,
-              "weight": 30.49309962016114,
-              "margin": 14
-            },
             {
               "roleLabel": "Enforcer",
               "passRate": 82,
@@ -252,7 +238,7 @@
               "margin": 5
             }
           ],
-          "topMargin": 14
+          "topMargin": 12
         },
         {
           "crimeId": 2534980,
@@ -332,7 +318,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -456,7 +442,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": [
         {
           "crimeId": 2534980,
@@ -485,15 +471,15 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796378404,
+      "checkedAt": 1796382005,
       "suggestions": []
     }
   },
-  "generatedAt": 1796378406,
-  "generatedAtUTC": "Fri, 04 Dec 2026 10:00 TCT"
+  "generatedAt": 1796382007,
+  "generatedAtUTC": "Fri, 04 Dec 2026 11:00 TCT"
 }
