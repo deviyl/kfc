@@ -2,29 +2,13 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": [
-        {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 5,
-          "roles": [
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 83,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 18
-            }
-          ],
-          "topMargin": 18
-        },
         {
           "crimeId": 2534981,
           "crimeName": "Market Forces",
           "difficulty": 3,
-          "filledCount": 0,
+          "filledCount": 1,
           "roles": [
             {
               "roleLabel": "Lookout",
@@ -32,13 +16,6 @@
               "requiredRate": 65,
               "weight": 16.36647471,
               "margin": 12
-            },
-            {
-              "roleLabel": "Arsonist",
-              "passRate": 74,
-              "requiredRate": 65,
-              "weight": 4.456390991,
-              "margin": 9
             },
             {
               "roleLabel": "Muscle",
@@ -68,7 +45,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -117,26 +94,10 @@
           "topMargin": 18
         },
         {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 5,
-          "roles": [
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 28
-            }
-          ],
-          "topMargin": 28
-        },
-        {
           "crimeId": 2534981,
           "crimeName": "Market Forces",
           "difficulty": 3,
-          "filledCount": 0,
+          "filledCount": 1,
           "roles": [
             {
               "roleLabel": "Lookout",
@@ -144,13 +105,6 @@
               "requiredRate": 65,
               "weight": 16.36647471,
               "margin": 26
-            },
-            {
-              "roleLabel": "Arsonist",
-              "passRate": 89,
-              "requiredRate": 65,
-              "weight": 4.456390991,
-              "margin": 24
             },
             {
               "roleLabel": "Enforcer",
@@ -180,7 +134,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": [
         {
           "crimeId": 2559147,
@@ -199,26 +153,10 @@
           "topMargin": 12
         },
         {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 5,
-          "roles": [
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 92,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 27
-            }
-          ],
-          "topMargin": 27
-        },
-        {
           "crimeId": 2534981,
           "crimeName": "Market Forces",
           "difficulty": 3,
-          "filledCount": 0,
+          "filledCount": 1,
           "roles": [
             {
               "roleLabel": "Lookout",
@@ -226,13 +164,6 @@
               "requiredRate": 65,
               "weight": 16.36647471,
               "margin": 24
-            },
-            {
-              "roleLabel": "Arsonist",
-              "passRate": 87,
-              "requiredRate": 65,
-              "weight": 4.456390991,
-              "margin": 22
             },
             {
               "roleLabel": "Muscle",
@@ -262,7 +193,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -386,37 +317,20 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796400006,
-      "suggestions": [
-        {
-          "crimeId": 2534980,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 5,
-          "roles": [
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 2
-            }
-          ],
-          "topMargin": 2
-        }
-      ]
+      "checkedAt": 1796403605,
+      "suggestions": []
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796400006,
+      "checkedAt": 1796403605,
       "suggestions": []
     }
   },
-  "generatedAt": 1796400008,
-  "generatedAtUTC": "Fri, 04 Dec 2026 16:00 TCT"
+  "generatedAt": 1796403606,
+  "generatedAtUTC": "Fri, 04 Dec 2026 17:00 TCT"
 }
