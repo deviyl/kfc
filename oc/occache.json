@@ -8,9 +8,9 @@
           "level": 94,
           "days_in_faction": 385,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1796356365,
-            "relative": "7 minutes ago"
+            "status": "Offline",
+            "timestamp": 1796357916,
+            "relative": "41 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -32,16 +32,16 @@
           "level": 13,
           "days_in_faction": 18,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1796351499,
-            "relative": "1 hour ago"
+            "status": "Offline",
+            "timestamp": 1796358339,
+            "relative": "34 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 6 mins ",
+            "details": "Severe emesis following Ipecac Syrup ingestion",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796360789
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -58,10 +58,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796354052,
-            "relative": "45 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
-            "description": "In hospital for 5 hrs 5 mins ",
+            "description": "In hospital for 4 hrs 5 mins ",
             "details": "Hospitalized by datcracker420",
             "state": "Hospital",
             "color": "red",
@@ -81,15 +81,15 @@
           "days_in_faction": 1295,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796353924,
+            "timestamp": 1796357562,
             "relative": "47 minutes ago"
           },
           "status": {
-            "description": "In hospital for 15 mins ",
+            "description": "In hospital for 38 mins ",
             "details": "Suffering from an acute hemolytic transfusion reaction",
             "state": "Hospital",
             "color": "red",
-            "until": 1796357749
+            "until": 1796362741
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -106,10 +106,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796347317,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
-            "description": "In hospital for 3 hrs 50 mins ",
+            "description": "In hospital for 2 hrs 50 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -129,8 +129,8 @@
           "days_in_faction": 458,
           "last_action": {
             "status": "Online",
-            "timestamp": 1796356671,
-            "relative": "2 minutes ago"
+            "timestamp": 1796360321,
+            "relative": "1 minute ago"
           },
           "status": {
             "description": "Okay",
@@ -153,15 +153,15 @@
           "days_in_faction": 102,
           "last_action": {
             "status": "Idle",
-            "timestamp": 1796356430,
-            "relative": "6 minutes ago"
+            "timestamp": 1796358584,
+            "relative": "30 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 50 mins ",
+            "details": "Severe emesis following Ipecac Syrup ingestion",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796363412
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -176,9 +176,9 @@
           "level": 89,
           "days_in_faction": 675,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796355865,
-            "relative": "15 minutes ago"
+            "status": "Online",
+            "timestamp": 1796360397,
+            "relative": "0 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -202,7 +202,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796338498,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
             "description": "In China",
@@ -226,10 +226,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796341116,
-            "relative": "4 hours ago"
+            "relative": "5 hours ago"
           },
           "status": {
-            "description": "In hospital for 1 hrs 11 mins ",
+            "description": "In hospital for 11 mins ",
             "details": "Hospitalized by -John-",
             "state": "Hospital",
             "color": "red",
@@ -249,11 +249,11 @@
           "days_in_faction": 74,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796340872,
-            "relative": "4 hours ago"
+            "timestamp": 1796358735,
+            "relative": "27 minutes ago"
           },
           "status": {
-            "description": "Traveling from Torn to South Africa",
+            "description": "Traveling from South Africa to Torn",
             "details": null,
             "state": "Traveling",
             "color": "blue",
@@ -273,16 +273,17 @@
           "level": 25,
           "days_in_faction": 390,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1796356789,
-            "relative": "0 minutes ago"
+            "status": "Idle",
+            "timestamp": 1796357738,
+            "relative": "44 minutes ago"
           },
           "status": {
-            "description": "Okay",
+            "description": "Traveling from Torn to Switzerland",
             "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "light_aircraft"
           },
           "revive_setting": "No one",
           "position": "Back of house with api",
@@ -298,22 +299,22 @@
           "days_in_faction": 497,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796355671,
-            "relative": "18 minutes ago"
+            "timestamp": 1796359134,
+            "relative": "21 minutes ago"
           },
           "status": {
-            "description": "In Hawaii",
-            "details": null,
-            "state": "Abroad",
-            "color": "blue",
-            "until": null
+            "description": "In a Hawaiian hospital for 4 hrs 43 mins ",
+            "details": "Hospitalized by Donniu",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796377429
           },
           "revive_setting": "No one",
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
           "is_in_oc": true,
-          "has_early_discharge": false
+          "has_early_discharge": true
         },
         {
           "id": 3796175,
@@ -322,15 +323,15 @@
           "days_in_faction": 291,
           "last_action": {
             "status": "Online",
-            "timestamp": 1796356748,
-            "relative": "0 minutes ago"
+            "timestamp": 1796360305,
+            "relative": "1 minute ago"
           },
           "status": {
-            "description": "In hospital for 33 secs",
-            "details": "Severe emesis following Ipecac Syrup ingestion",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796356835
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -345,9 +346,9 @@
           "level": 25,
           "days_in_faction": 102,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1796356683,
-            "relative": "1 minute ago"
+            "status": "Offline",
+            "timestamp": 1796359897,
+            "relative": "8 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -371,7 +372,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796339197,
-            "relative": "4 hours ago"
+            "relative": "5 hours ago"
           },
           "status": {
             "description": "In Argentina",
@@ -395,31 +396,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796341956,
-            "relative": "4 hours ago"
-          },
-          "status": {
-            "description": "In hospital for 45 mins ",
-            "details": "Got a nasty surprise in the post.",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796359526
-          },
-          "revive_setting": "No one",
-          "position": "Back of House",
-          "is_revivable": false,
-          "is_on_wall": false,
-          "is_in_oc": true,
-          "has_early_discharge": false
-        },
-        {
-          "id": 4006094,
-          "name": "MissYachty",
-          "level": 51,
-          "days_in_faction": 255,
-          "last_action": {
-            "status": "Online",
-            "timestamp": 1796356673,
-            "relative": "2 minutes ago"
+            "relative": "5 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -436,21 +413,46 @@
           "has_early_discharge": false
         },
         {
+          "id": 4006094,
+          "name": "MissYachty",
+          "level": 52,
+          "days_in_faction": 255,
+          "last_action": {
+            "status": "Offline",
+            "timestamp": 1796359038,
+            "relative": "22 minutes ago"
+          },
+          "status": {
+            "description": "Traveling from Torn to South Africa",
+            "details": null,
+            "state": "Traveling",
+            "color": "blue",
+            "until": null,
+            "plane_image_type": "airliner"
+          },
+          "revive_setting": "No one",
+          "position": "Back of House",
+          "is_revivable": false,
+          "is_on_wall": false,
+          "is_in_oc": true,
+          "has_early_discharge": false
+        },
+        {
           "id": 4191720,
           "name": "UhtredRagnar",
           "level": 43,
           "days_in_faction": 255,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796355032,
-            "relative": "29 minutes ago"
+            "timestamp": 1796360108,
+            "relative": "4 minutes ago"
           },
           "status": {
-            "description": "In hospital for 46 mins ",
+            "description": "In hospital for 59 mins ",
             "details": "Severe emesis following Ipecac Syrup ingestion",
             "state": "Hospital",
             "color": "red",
-            "until": 1796359580
+            "until": 1796363997
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -467,7 +469,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796344238,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -491,22 +493,21 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796348357,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
-            "description": "Traveling from China to Torn",
-            "details": null,
-            "state": "Traveling",
-            "color": "blue",
-            "until": null,
-            "plane_image_type": "light_aircraft"
+            "description": "In hospital for 2 hrs 42 mins ",
+            "details": "Hospitalized by BimmerBoyNacho",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796370142
           },
           "revive_setting": "No one",
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
           "is_in_oc": true,
-          "has_early_discharge": false
+          "has_early_discharge": true
         },
         {
           "id": 4433306,
@@ -515,15 +516,16 @@
           "days_in_faction": 85,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796342452,
-            "relative": "3 hours ago"
+            "timestamp": 1796360220,
+            "relative": "3 minutes ago"
           },
           "status": {
-            "description": "In China",
+            "description": "Traveling from China to Torn",
             "details": null,
-            "state": "Abroad",
+            "state": "Traveling",
             "color": "blue",
-            "until": null
+            "until": null,
+            "plane_image_type": "airliner"
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -540,10 +542,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796344635,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
-            "description": "In hospital for 3 hrs 59 mins ",
+            "description": "In hospital for 2 hrs 59 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -563,11 +565,11 @@
           "days_in_faction": 30,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796352893,
-            "relative": "1 hour ago"
+            "timestamp": 1796357212,
+            "relative": "53 minutes ago"
           },
           "status": {
-            "description": "In hospital for 4 hrs 17 mins ",
+            "description": "In hospital for 3 hrs 17 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -587,11 +589,11 @@
           "days_in_faction": 63,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796356124,
-            "relative": "11 minutes ago"
+            "timestamp": 1796359678,
+            "relative": "12 minutes ago"
           },
           "status": {
-            "description": "In hospital for 2 hrs 5 mins ",
+            "description": "In hospital for 1 hrs 5 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -612,10 +614,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796335303,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
-            "description": "In hospital for 4 hrs 38 mins ",
+            "description": "In hospital for 3 hrs 38 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -636,7 +638,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796351961,
-            "relative": "1 hour ago"
+            "relative": "2 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -660,10 +662,10 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796318344,
-            "relative": "10 hours ago"
+            "relative": "11 hours ago"
           },
           "status": {
-            "description": "In hospital for 69 hrs 14 mins ",
+            "description": "In hospital for 68 hrs 14 mins ",
             "details": "Overdosed on Xanax",
             "state": "Hospital",
             "color": "red",
@@ -683,15 +685,15 @@
           "days_in_faction": 54,
           "last_action": {
             "status": "Online",
-            "timestamp": 1796356714,
-            "relative": "1 minute ago"
+            "timestamp": 1796360400,
+            "relative": "0 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 1 hrs 9 mins ",
+            "details": "Severe emesis following Ipecac Syrup ingestion",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796364553
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -708,7 +710,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796356740,
-            "relative": "1 minute ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -730,12 +732,12 @@
           "level": 11,
           "days_in_faction": 6,
           "last_action": {
-            "status": "Online",
-            "timestamp": 1796356784,
-            "relative": "0 minutes ago"
+            "status": "Offline",
+            "timestamp": 1796357736,
+            "relative": "44 minutes ago"
           },
           "status": {
-            "description": "In hospital for 4 hrs 10 mins ",
+            "description": "In hospital for 3 hrs 10 mins ",
             "details": "Hospitalized by someone",
             "state": "Hospital",
             "color": "red",
@@ -895,7 +897,7 @@
                 "outcome": null,
                 "id": 3993903,
                 "joined_at": 1796301203,
-                "progress": 18.78,
+                "progress": 22.95,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 47
@@ -974,7 +976,7 @@
                 "outcome": null,
                 "id": 4539663,
                 "joined_at": 1796274328,
-                "progress": 95.46,
+                "progress": 99.62,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 82
@@ -1116,7 +1118,7 @@
                 "outcome": null,
                 "id": 2741991,
                 "joined_at": 1796299812,
-                "progress": 17.22,
+                "progress": 21.39,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 69
@@ -1195,7 +1197,7 @@
                 "outcome": null,
                 "id": 3163147,
                 "joined_at": 1796283628,
-                "progress": 12.68,
+                "progress": 16.85,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 84
@@ -1440,7 +1442,7 @@
                 "outcome": null,
                 "id": 2418103,
                 "joined_at": 1796261306,
-                "progress": 23.96,
+                "progress": 28.13,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 72
@@ -13469,6 +13471,6 @@
       }
     }
   },
-  "savedAt": 1796356809,
-  "savedAtUTC": "Fri, 04 Dec 2026 04:00 TCT"
+  "savedAt": 1796360402,
+  "savedAtUTC": "Fri, 04 Dec 2026 05:00 TCT"
 }
