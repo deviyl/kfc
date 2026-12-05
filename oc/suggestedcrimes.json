@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -45,7 +45,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -134,7 +134,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": [
         {
           "crimeId": 2559147,
@@ -193,7 +193,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -202,25 +202,25 @@
           "filledCount": 0,
           "roles": [
             {
+              "roleLabel": "Muscle #2",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 2.659259022,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Muscle #3",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 9.165081208,
+              "margin": 18
+            },
+            {
               "roleLabel": "Lookout",
               "passRate": 83,
               "requiredRate": 65,
               "weight": 6.188888612,
               "margin": 18
-            },
-            {
-              "roleLabel": "Muscle #2",
-              "passRate": 82,
-              "requiredRate": 65,
-              "weight": 2.659259022,
-              "margin": 17
-            },
-            {
-              "roleLabel": "Muscle #3",
-              "passRate": 82,
-              "requiredRate": 65,
-              "weight": 9.165081208,
-              "margin": 17
             },
             {
               "roleLabel": "Enforcer",
@@ -231,10 +231,10 @@
             },
             {
               "roleLabel": "Muscle #1",
-              "passRate": 82,
+              "passRate": 83,
               "requiredRate": 70,
               "weight": 20.01365691,
-              "margin": 12
+              "margin": 13
             },
             {
               "roleLabel": "Sniper",
@@ -303,20 +303,20 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": []
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": []
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796454005,
+      "checkedAt": 1796457605,
       "suggestions": []
     }
   },
-  "generatedAt": 1796454006,
-  "generatedAtUTC": "Sat, 05 Dec 2026 07:00 TCT"
+  "generatedAt": 1796457606,
+  "generatedAtUTC": "Sat, 05 Dec 2026 08:00 TCT"
 }
