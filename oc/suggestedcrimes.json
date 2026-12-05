@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796428805,
+      "checkedAt": 1796432406,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -45,7 +45,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796428805,
+      "checkedAt": 1796432406,
       "suggestions": [
         {
           "crimeId": 2549770,
@@ -132,9 +132,68 @@
         }
       ]
     },
+    "3913421": {
+      "name": "Wolfylein",
+      "checkedAt": 1796432406,
+      "suggestions": [
+        {
+          "crimeId": 2559147,
+          "crimeName": "Guardian Ángels",
+          "difficulty": 5,
+          "filledCount": 2,
+          "roles": [
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 82,
+              "requiredRate": 70,
+              "weight": 27.404376861170505,
+              "margin": 12
+            }
+          ],
+          "topMargin": 12
+        },
+        {
+          "crimeId": 2534981,
+          "crimeName": "Market Forces",
+          "difficulty": 3,
+          "filledCount": 1,
+          "roles": [
+            {
+              "roleLabel": "Lookout",
+              "passRate": 89,
+              "requiredRate": 65,
+              "weight": 16.36647471,
+              "margin": 24
+            },
+            {
+              "roleLabel": "Muscle",
+              "passRate": 91,
+              "requiredRate": 70,
+              "weight": 22.54604208,
+              "margin": 21
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 88,
+              "requiredRate": 70,
+              "weight": 29.4020952,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Negotiator",
+              "passRate": 87,
+              "requiredRate": 70,
+              "weight": 27.22899702,
+              "margin": 17
+            }
+          ],
+          "topMargin": 24
+        }
+      ]
+    },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796428805,
+      "checkedAt": 1796432406,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -217,13 +276,6 @@
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Looter #2",
-              "passRate": 88,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 23
-            },
-            {
               "roleLabel": "Looter #3",
               "passRate": 88,
               "requiredRate": 65,
@@ -249,12 +301,22 @@
         }
       ]
     },
+    "4539663": {
+      "name": "lilypadprincess",
+      "checkedAt": 1796432406,
+      "suggestions": []
+    },
+    "4541781": {
+      "name": "FaeBreaker",
+      "checkedAt": 1796432406,
+      "suggestions": []
+    },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796428805,
+      "checkedAt": 1796432406,
       "suggestions": []
     }
   },
-  "generatedAt": 1796428829,
-  "generatedAtUTC": "Sat, 05 Dec 2026 00:00 TCT"
+  "generatedAt": 1796432408,
+  "generatedAtUTC": "Sat, 05 Dec 2026 01:00 TCT"
 }
