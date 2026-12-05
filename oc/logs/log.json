@@ -983,6 +983,16 @@
           "itemId": 1381,
           "itemName": "ID Badge"
         }
+      },
+      {
+        "crimeId": 2534979,
+        "crimeName": "Pet Project",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796511613,
+        "details": {
+          "role": "Muscle",
+          "memberStatus": "Traveling"
+        }
       }
     ]
   },
@@ -996,6 +1006,16 @@
         "timestamp": 1795140026,
         "details": {
           "role": "Muscle",
+          "memberStatus": "Hospital"
+        }
+      },
+      {
+        "crimeId": 2534979,
+        "crimeName": "Pet Project",
+        "alert": "Completed and Waiting",
+        "timestamp": 1796511613,
+        "details": {
+          "role": "Picklock",
           "memberStatus": "Hospital"
         }
       }
