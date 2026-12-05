@@ -741,6 +741,17 @@
           "role": "Looter #2",
           "memberStatus": "Hospital"
         }
+      },
+      {
+        "crimeId": 2568464,
+        "crimeName": "Cash Me if You Can",
+        "alert": "Missing Required Item",
+        "timestamp": 1796493614,
+        "details": {
+          "role": "Thief #2",
+          "itemId": 1379,
+          "itemName": "ATM Key"
+        }
       }
     ]
   },
