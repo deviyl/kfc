@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -147,7 +147,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": [
         {
           "crimeId": 2575174,
@@ -364,13 +364,6 @@
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Hustler #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.000400474,
-              "margin": 28
-            },
-            {
               "roleLabel": "Hustler #2",
               "passRate": 93,
               "requiredRate": 65,
@@ -398,8 +391,24 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": [
+        {
+          "crimeId": 2575403,
+          "crimeName": "Counter Offer",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Looter",
+              "passRate": 69,
+              "requiredRate": 65,
+              "weight": 6.998750427,
+              "margin": 4
+            }
+          ],
+          "topMargin": 4
+        },
         {
           "crimeId": 2556756,
           "crimeName": "Stage Fright",
@@ -508,7 +517,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -574,7 +583,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -640,10 +649,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796590805,
+      "checkedAt": 1796594405,
       "suggestions": []
     }
   },
-  "generatedAt": 1796590807,
-  "generatedAtUTC": "Sun, 06 Dec 2026 21:00 TCT"
+  "generatedAt": 1796594408,
+  "generatedAtUTC": "Sun, 06 Dec 2026 22:00 TCT"
 }
