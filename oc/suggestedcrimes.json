@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796511606,
+      "checkedAt": 1796515212,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -145,240 +145,10 @@
         }
       ]
     },
-    "3722358": {
-      "name": "Deviyl",
-      "checkedAt": 1796511606,
-      "suggestions": [
-        {
-          "crimeId": 2549770,
-          "crimeName": "Bidding War",
-          "difficulty": 6,
-          "filledCount": 3,
-          "roles": [
-            {
-              "roleLabel": "Robber #2",
-              "passRate": 76,
-              "requiredRate": 70,
-              "weight": 22.87302433,
-              "margin": 6
-            },
-            {
-              "roleLabel": "Robber #3",
-              "passRate": 76,
-              "requiredRate": 70,
-              "weight": 31.67051915,
-              "margin": 6
-            },
-            {
-              "roleLabel": "Driver",
-              "passRate": 69,
-              "requiredRate": 65,
-              "weight": 12.5356157,
-              "margin": 4
-            }
-          ],
-          "topMargin": 6
-        },
-        {
-          "crimeId": 2568469,
-          "crimeName": "Leave No Trace",
-          "difficulty": 6,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Techie",
-              "passRate": 75,
-              "requiredRate": 70,
-              "weight": 29.01099583,
-              "margin": 5
-            },
-            {
-              "roleLabel": "Imitator",
-              "passRate": 75,
-              "requiredRate": 75,
-              "weight": 36.85827347,
-              "margin": 0
-            }
-          ],
-          "topMargin": 5
-        },
-        {
-          "crimeId": 2559147,
-          "crimeName": "Guardian Ángels",
-          "difficulty": 5,
-          "filledCount": 2,
-          "roles": [
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 88,
-              "requiredRate": 70,
-              "weight": 27.404376861170505,
-              "margin": 18
-            }
-          ],
-          "topMargin": 18
-        },
-        {
-          "crimeId": 2534981,
-          "crimeName": "Market Forces",
-          "difficulty": 3,
-          "filledCount": 1,
-          "roles": [
-            {
-              "roleLabel": "Lookout",
-              "passRate": 91,
-              "requiredRate": 65,
-              "weight": 16.36647471,
-              "margin": 26
-            },
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 92,
-              "requiredRate": 70,
-              "weight": 29.4020952,
-              "margin": 22
-            },
-            {
-              "roleLabel": "Muscle",
-              "passRate": 92,
-              "requiredRate": 70,
-              "weight": 22.54604208,
-              "margin": 22
-            },
-            {
-              "roleLabel": "Negotiator",
-              "passRate": 91,
-              "requiredRate": 70,
-              "weight": 27.22899702,
-              "margin": 21
-            }
-          ],
-          "topMargin": 26
-        },
-        {
-          "crimeId": 2568468,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Imitator #2",
-              "passRate": 93,
-              "requiredRate": 70,
-              "weight": 27.46467248,
-              "margin": 23
-            },
-            {
-              "roleLabel": "Imitator #3",
-              "passRate": 93,
-              "requiredRate": 75,
-              "weight": 41.32194207,
-              "margin": 18
-            }
-          ],
-          "topMargin": 28
-        },
-        {
-          "crimeId": 2568467,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Imitator #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 93,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 28
-            },
-            {
-              "roleLabel": "Imitator #2",
-              "passRate": 93,
-              "requiredRate": 70,
-              "weight": 27.46467248,
-              "margin": 23
-            },
-            {
-              "roleLabel": "Imitator #3",
-              "passRate": 93,
-              "requiredRate": 75,
-              "weight": 41.32194207,
-              "margin": 18
-            }
-          ],
-          "topMargin": 28
-        }
-      ]
-    },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796511606,
+      "checkedAt": 1796515212,
       "suggestions": [
-        {
-          "crimeId": 2559147,
-          "crimeName": "Guardian Ángels",
-          "difficulty": 5,
-          "filledCount": 2,
-          "roles": [
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 82,
-              "requiredRate": 70,
-              "weight": 27.404376861170505,
-              "margin": 12
-            }
-          ],
-          "topMargin": 12
-        },
         {
           "crimeId": 2534981,
           "crimeName": "Market Forces",
@@ -522,7 +292,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796511606,
+      "checkedAt": 1796515212,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -605,13 +375,6 @@
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Looter #3",
-              "passRate": 88,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 23
-            },
-            {
               "roleLabel": "Imitator #1",
               "passRate": 85,
               "requiredRate": 65,
@@ -626,79 +389,13 @@
               "margin": 15
             }
           ],
-          "topMargin": 23
-        }
-      ]
-    },
-    "4539663": {
-      "name": "lilypadprincess",
-      "checkedAt": 1796511606,
-      "suggestions": [
-        {
-          "crimeId": 2568468,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 2
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 2
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 2
-            }
-          ],
-          "topMargin": 2
-        },
-        {
-          "crimeId": 2568467,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 2
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 2
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 2
-            }
-          ],
-          "topMargin": 2
+          "topMargin": 20
         }
       ]
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796511606,
+      "checkedAt": 1796515212,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -764,10 +461,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796511606,
+      "checkedAt": 1796515212,
       "suggestions": []
     }
   },
-  "generatedAt": 1796511608,
-  "generatedAtUTC": "Sat, 05 Dec 2026 23:00 TCT"
+  "generatedAt": 1796515233,
+  "generatedAtUTC": "Sun, 06 Dec 2026 00:00 TCT"
 }
