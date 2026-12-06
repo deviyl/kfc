@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -147,23 +147,44 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": [
         {
-          "crimeId": 2563999,
-          "crimeName": "Window of Opportunity",
+          "crimeId": 2575174,
+          "crimeName": "Blast from the Past",
           "difficulty": 7,
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Muscle #2",
-              "passRate": 69,
+              "roleLabel": "Picklock #1",
+              "passRate": 68,
               "requiredRate": 65,
-              "weight": 17.012809289077286,
-              "margin": 4
+              "weight": 10.84876785,
+              "margin": 3
+            },
+            {
+              "roleLabel": "Picklock #2",
+              "passRate": 68,
+              "requiredRate": 65,
+              "weight": 2.873753178,
+              "margin": 3
+            },
+            {
+              "roleLabel": "Hacker",
+              "passRate": 67,
+              "requiredRate": 65,
+              "weight": 12.05662038,
+              "margin": 2
+            },
+            {
+              "roleLabel": "Bomber",
+              "passRate": 67,
+              "requiredRate": 65,
+              "weight": 15.61710346,
+              "margin": 2
             }
           ],
-          "topMargin": 4
+          "topMargin": 3
         },
         {
           "crimeId": 2569349,
@@ -335,12 +356,49 @@
             }
           ],
           "topMargin": 26
+        },
+        {
+          "crimeId": 2575171,
+          "crimeName": "Smoke and Wing Mirrors",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Hustler #1",
+              "passRate": 93,
+              "requiredRate": 65,
+              "weight": 9.000400474,
+              "margin": 28
+            },
+            {
+              "roleLabel": "Hustler #2",
+              "passRate": 93,
+              "requiredRate": 65,
+              "weight": 12.99696212,
+              "margin": 28
+            },
+            {
+              "roleLabel": "Imitator",
+              "passRate": 92,
+              "requiredRate": 70,
+              "weight": 27.10752487,
+              "margin": 22
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 91,
+              "requiredRate": 75,
+              "weight": 50.89511253,
+              "margin": 16
+            }
+          ],
+          "topMargin": 28
         }
       ]
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -450,7 +508,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -516,7 +574,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -582,10 +640,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796587203,
+      "checkedAt": 1796590805,
       "suggestions": []
     }
   },
-  "generatedAt": 1796587204,
-  "generatedAtUTC": "Sun, 06 Dec 2026 20:00 TCT"
+  "generatedAt": 1796590807,
+  "generatedAtUTC": "Sun, 06 Dec 2026 21:00 TCT"
 }
