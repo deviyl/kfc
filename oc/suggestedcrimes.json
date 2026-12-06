@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -147,7 +147,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": [
         {
           "crimeId": 2563999,
@@ -161,13 +161,6 @@
               "requiredRate": 65,
               "weight": 17.012809289077286,
               "margin": 4
-            },
-            {
-              "roleLabel": "Engineer",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": 14.55335487209706,
-              "margin": 1
             }
           ],
           "topMargin": 4
@@ -347,7 +340,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -457,7 +450,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -467,27 +460,27 @@
           "roles": [
             {
               "roleLabel": "Looter #1",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": 9.394999578,
-              "margin": 2
+              "margin": 3
             },
             {
               "roleLabel": "Looter #2",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": -0.0003562738035,
-              "margin": 2
+              "margin": 3
             },
             {
               "roleLabel": "Looter #3",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": 12.42374256,
-              "margin": 2
+              "margin": 3
             }
           ],
-          "topMargin": 2
+          "topMargin": 3
         },
         {
           "crimeId": 2568467,
@@ -497,33 +490,33 @@
           "roles": [
             {
               "roleLabel": "Looter #1",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": 9.394999578,
-              "margin": 2
+              "margin": 3
             },
             {
               "roleLabel": "Looter #2",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": -0.0003562738035,
-              "margin": 2
+              "margin": 3
             },
             {
               "roleLabel": "Looter #3",
-              "passRate": 67,
+              "passRate": 68,
               "requiredRate": 65,
               "weight": 12.42374256,
-              "margin": 2
+              "margin": 3
             }
           ],
-          "topMargin": 2
+          "topMargin": 3
         }
       ]
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -589,10 +582,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796565602,
+      "checkedAt": 1796569203,
       "suggestions": []
     }
   },
-  "generatedAt": 1796565604,
-  "generatedAtUTC": "Sun, 06 Dec 2026 14:00 TCT"
+  "generatedAt": 1796569204,
+  "generatedAtUTC": "Sun, 06 Dec 2026 15:00 TCT"
 }
