@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -147,7 +147,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2563999,
@@ -288,13 +288,6 @@
               "requiredRate": 70,
               "weight": 31.12279075,
               "margin": 14
-            },
-            {
-              "roleLabel": "Techie",
-              "passRate": 86,
-              "requiredRate": 75,
-              "weight": 38.37053402,
-              "margin": 11
             }
           ],
           "topMargin": 14
@@ -354,7 +347,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2571690,
@@ -529,7 +522,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -606,24 +599,45 @@
           "topMargin": 11
         },
         {
-          "crimeId": 2545887,
-          "crimeName": "Gaslight the Way",
+          "crimeId": 2571752,
+          "crimeName": "Market Forces",
           "difficulty": 3,
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Imitator #1",
+              "roleLabel": "Lookout",
               "passRate": 85,
               "requiredRate": 65,
-              "weight": 9.394999578,
+              "weight": 16.36647471,
               "margin": 20
             },
             {
-              "roleLabel": "Imitator #2",
-              "passRate": 85,
+              "roleLabel": "Arsonist",
+              "passRate": 81,
+              "requiredRate": 65,
+              "weight": 4.456390991,
+              "margin": 16
+            },
+            {
+              "roleLabel": "Muscle",
+              "passRate": 84,
               "requiredRate": 70,
-              "weight": 27.46467248,
-              "margin": 15
+              "weight": 22.54604208,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 82,
+              "requiredRate": 70,
+              "weight": 29.4020952,
+              "margin": 12
+            },
+            {
+              "roleLabel": "Negotiator",
+              "passRate": 80,
+              "requiredRate": 70,
+              "weight": 27.22899702,
+              "margin": 10
             }
           ],
           "topMargin": 20
@@ -632,7 +646,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -698,7 +712,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -764,10 +778,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796518803,
+      "checkedAt": 1796522405,
       "suggestions": []
     }
   },
-  "generatedAt": 1796518805,
-  "generatedAtUTC": "Sun, 06 Dec 2026 01:00 TCT"
+  "generatedAt": 1796522408,
+  "generatedAtUTC": "Sun, 06 Dec 2026 02:00 TCT"
 }
