@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -147,7 +147,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": [
         {
           "crimeId": 2563999,
@@ -347,7 +347,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -423,13 +423,6 @@
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Lookout",
-              "passRate": 85,
-              "requiredRate": 65,
-              "weight": 16.36647471,
-              "margin": 20
-            },
-            {
               "roleLabel": "Arsonist",
               "passRate": 81,
               "requiredRate": 65,
@@ -458,13 +451,13 @@
               "margin": 10
             }
           ],
-          "topMargin": 20
+          "topMargin": 16
         }
       ]
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -530,7 +523,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -596,10 +589,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796558403,
+      "checkedAt": 1796562003,
       "suggestions": []
     }
   },
-  "generatedAt": 1796558406,
-  "generatedAtUTC": "Sun, 06 Dec 2026 12:00 TCT"
+  "generatedAt": 1796562005,
+  "generatedAtUTC": "Sun, 06 Dec 2026 13:00 TCT"
 }
