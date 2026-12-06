@@ -10,7 +10,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796510891,
-            "relative": "11 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -32,16 +32,16 @@
           "level": 13,
           "days_in_faction": 19,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796469356,
-            "relative": "11 hours ago"
+            "status": "Idle",
+            "timestamp": 1796513536,
+            "relative": "28 minutes ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In hospital for 1 hrs 46 mins ",
+            "details": "Fractured skull from repeated head trauma",
+            "state": "Hospital",
+            "color": "red",
+            "until": 1796521651
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -58,20 +58,20 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796508927,
-            "relative": "44 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In jail for 46 hrs 33 mins ",
+            "details": "Armed robbery and hostage taking",
+            "state": "Jail",
+            "color": "red",
+            "until": 1796682836
           },
           "revive_setting": "No one",
           "position": "Leader",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -82,20 +82,20 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796503879,
-            "relative": "2 hours ago"
+            "relative": "3 hours ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In jail for 42 hrs 25 mins ",
+            "details": "Armed robbery and hostage taking",
+            "state": "Jail",
+            "color": "red",
+            "until": 1796667983
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
           "is_revivable": true,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -106,7 +106,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796480031,
-            "relative": "8 hours ago"
+            "relative": "9 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -129,8 +129,8 @@
           "days_in_faction": 459,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796497560,
-            "relative": "3 hours ago"
+            "timestamp": 1796512751,
+            "relative": "41 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -154,7 +154,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796509649,
-            "relative": "32 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -177,8 +177,8 @@
           "days_in_faction": 677,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796506738,
-            "relative": "1 hour ago"
+            "timestamp": 1796514961,
+            "relative": "4 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -201,8 +201,8 @@
           "days_in_faction": 138,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796495835,
-            "relative": "4 hours ago"
+            "timestamp": 1796514619,
+            "relative": "10 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -215,7 +215,7 @@
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": false,
+          "is_in_oc": true,
           "has_early_discharge": false
         },
         {
@@ -225,8 +225,8 @@
           "days_in_faction": 645,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796509209,
-            "relative": "39 minutes ago"
+            "timestamp": 1796514255,
+            "relative": "16 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -250,7 +250,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796508799,
-            "relative": "46 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Traveling from Japan to Torn",
@@ -273,9 +273,9 @@
           "level": 25,
           "days_in_faction": 392,
           "last_action": {
-            "status": "Idle",
-            "timestamp": 1796510588,
-            "relative": "16 minutes ago"
+            "status": "Online",
+            "timestamp": 1796515191,
+            "relative": "0 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -288,7 +288,7 @@
           "position": "Back of house with api",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -297,9 +297,9 @@
           "level": 75,
           "days_in_faction": 499,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796509744,
-            "relative": "30 minutes ago"
+            "status": "Online",
+            "timestamp": 1796515219,
+            "relative": "0 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -323,7 +323,7 @@
           "last_action": {
             "status": "Idle",
             "timestamp": 1796509946,
-            "relative": "27 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Okay",
@@ -347,20 +347,20 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796498828,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In jail for 46 hrs 1 mins ",
+            "details": "Armed robbery and hostage taking",
+            "state": "Jail",
+            "color": "red",
+            "until": 1796680898
           },
           "revive_setting": "No one",
           "position": "Back of House",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -371,20 +371,20 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796508598,
-            "relative": "50 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
-            "description": "Okay",
-            "details": null,
-            "state": "Okay",
-            "color": "green",
-            "until": null
+            "description": "In jail for 40 hrs 39 mins ",
+            "details": "Armed robbery and hostage taking",
+            "state": "Jail",
+            "color": "red",
+            "until": 1796661597
           },
           "revive_setting": "No one",
           "position": "Back of house with api",
           "is_revivable": false,
           "is_on_wall": false,
-          "is_in_oc": true,
+          "is_in_oc": false,
           "has_early_discharge": false
         },
         {
@@ -393,16 +393,16 @@
           "level": 58,
           "days_in_faction": 319,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796511080,
-            "relative": "8 minutes ago"
+            "status": "Online",
+            "timestamp": 1796515227,
+            "relative": "0 minutes ago"
           },
           "status": {
-            "description": "In hospital for 53 mins ",
+            "description": "In hospital for 1 hrs 18 mins ",
             "details": "Severe emesis following Ipecac Syrup ingestion",
             "state": "Hospital",
             "color": "red",
-            "until": 1796514829
+            "until": 1796519916
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -415,11 +415,11 @@
           "id": 4006094,
           "name": "MissYachty",
           "level": 52,
-          "days_in_faction": 256,
+          "days_in_faction": 257,
           "last_action": {
             "status": "Offline",
             "timestamp": 1796499877,
-            "relative": "3 hours ago"
+            "relative": "4 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -442,8 +442,8 @@
           "days_in_faction": 257,
           "last_action": {
             "status": "Online",
-            "timestamp": 1796511596,
-            "relative": "0 minutes ago"
+            "timestamp": 1796515118,
+            "relative": "1 minute ago"
           },
           "status": {
             "description": "Okay",
@@ -466,11 +466,11 @@
           "days_in_faction": 47,
           "last_action": {
             "status": "Idle",
-            "timestamp": 1796511276,
-            "relative": "5 minutes ago"
+            "timestamp": 1796512980,
+            "relative": "37 minutes ago"
           },
           "status": {
-            "description": "Traveling from Torn to United Kingdom",
+            "description": "Traveling from United Kingdom to Torn",
             "details": null,
             "state": "Traveling",
             "color": "blue",
@@ -490,9 +490,9 @@
           "level": 40,
           "days_in_faction": 117,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796508145,
-            "relative": "57 minutes ago"
+            "status": "Online",
+            "timestamp": 1796515222,
+            "relative": "0 minutes ago"
           },
           "status": {
             "description": "Okay",
@@ -512,18 +512,18 @@
           "id": 4433306,
           "name": "Pheeby",
           "level": 32,
-          "days_in_faction": 86,
+          "days_in_faction": 87,
           "last_action": {
             "status": "Offline",
             "timestamp": 1796511333,
-            "relative": "4 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
-            "description": "In hospital for 11 mins ",
-            "details": "Choked out by Leslie",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796512272
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -540,7 +540,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796478759,
-            "relative": "9 hours ago"
+            "relative": "10 hours ago"
           },
           "status": {
             "description": "Okay",
@@ -562,16 +562,16 @@
           "level": 21,
           "days_in_faction": 32,
           "last_action": {
-            "status": "Offline",
-            "timestamp": 1796511479,
-            "relative": "2 minutes ago"
+            "status": "Online",
+            "timestamp": 1796515184,
+            "relative": "0 minutes ago"
           },
           "status": {
-            "description": "In hospital for 26 mins ",
-            "details": "Mugged by someone",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796513205
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -587,16 +587,15 @@
           "days_in_faction": 65,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796508984,
-            "relative": "43 minutes ago"
+            "timestamp": 1796512826,
+            "relative": "40 minutes ago"
           },
           "status": {
-            "description": "Traveling from Japan to Torn",
+            "description": "Okay",
             "details": null,
-            "state": "Traveling",
-            "color": "blue",
-            "until": null,
-            "plane_image_type": "light_aircraft"
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "Everyone",
           "position": "Back of House",
@@ -613,7 +612,7 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796510999,
-            "relative": "10 minutes ago"
+            "relative": "1 hour ago"
           },
           "status": {
             "description": "Traveling from Torn to Japan",
@@ -638,14 +637,14 @@
           "last_action": {
             "status": "Offline",
             "timestamp": 1796492994,
-            "relative": "5 hours ago"
+            "relative": "6 hours ago"
           },
           "status": {
-            "description": "In hospital for 31 mins ",
-            "details": "Mugged by someone",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796513506
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -661,8 +660,8 @@
           "days_in_faction": 56,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796509268,
-            "relative": "38 minutes ago"
+            "timestamp": 1796515033,
+            "relative": "3 minutes ago"
           },
           "status": {
             "description": "Traveling from Switzerland to Torn",
@@ -686,15 +685,15 @@
           "days_in_faction": 50,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796507112,
-            "relative": "1 hour ago"
+            "timestamp": 1796514590,
+            "relative": "10 minutes ago"
           },
           "status": {
-            "description": "In hospital for 37 mins ",
-            "details": "Mugged by someone",
-            "state": "Hospital",
-            "color": "red",
-            "until": 1796513831
+            "description": "Okay",
+            "details": null,
+            "state": "Okay",
+            "color": "green",
+            "until": null
           },
           "revive_setting": "No one",
           "position": "Back of House",
@@ -710,7 +709,7 @@
           "days_in_faction": 8,
           "last_action": {
             "status": "Offline",
-            "timestamp": 1796511029,
+            "timestamp": 1796514657,
             "relative": "9 minutes ago"
           },
           "status": {
@@ -1091,7 +1090,7 @@
                 "outcome": null,
                 "id": 4643819,
                 "joined_at": 1796489594,
-                "progress": 25.47,
+                "progress": 29.68,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 52
@@ -1109,7 +1108,7 @@
           "created_at": 1796461713,
           "planning_at": 1796490017,
           "executed_at": null,
-          "ready_at": 1796576417,
+          "ready_at": 1796662817,
           "expired_at": 1797066513,
           "slots": [
             {
@@ -1143,7 +1142,7 @@
                 "outcome": null,
                 "id": 4487995,
                 "joined_at": 1796490017,
-                "progress": 24.98,
+                "progress": 29.19,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 81
@@ -1156,23 +1155,29 @@
                 "number": 1
               },
               "item_requirement": null,
-              "user": null,
-              "checkpoint_pass_rate": 0
+              "user": {
+                "outcome": null,
+                "id": 3582700,
+                "joined_at": 1796514611,
+                "progress": 0,
+                "item_outcome": null
+              },
+              "checkpoint_pass_rate": 85
             }
           ],
           "rewards": null,
-          "overallPassRate": 81
+          "overallPassRate": 82.6
         },
         {
           "id": 2559147,
           "previous_crime_id": null,
           "name": "Guardian Ángels",
           "difficulty": 5,
-          "status": "Recruiting",
+          "status": "Planning",
           "created_at": 1796299820,
           "planning_at": 1796380208,
           "executed_at": null,
-          "ready_at": 1796553008,
+          "ready_at": 1796639408,
           "expired_at": 1796904620,
           "slots": [
             {
@@ -1183,8 +1188,14 @@
                 "number": 1
               },
               "item_requirement": null,
-              "user": null,
-              "checkpoint_pass_rate": 0
+              "user": {
+                "outcome": null,
+                "id": 3562619,
+                "joined_at": 1796514890,
+                "progress": 0,
+                "item_outcome": null
+              },
+              "checkpoint_pass_rate": 89
             },
             {
               "position": "Hustler",
@@ -1198,7 +1209,7 @@
                 "outcome": null,
                 "id": 3599627,
                 "joined_at": 1796383506,
-                "progress": 52.08,
+                "progress": 56.28,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 88
@@ -1226,7 +1237,7 @@
             }
           ],
           "rewards": null,
-          "overallPassRate": 88.8
+          "overallPassRate": 88.9
         },
         {
           "id": 2549770,
@@ -1339,7 +1350,7 @@
                 "outcome": null,
                 "id": 3251423,
                 "joined_at": 1796344922,
-                "progress": 97.95,
+                "progress": 100,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 72
@@ -1418,7 +1429,7 @@
                 "outcome": null,
                 "id": 3774090,
                 "joined_at": 1796302118,
-                "progress": 74.62,
+                "progress": 78.83,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 95
@@ -1426,148 +1437,6 @@
           ],
           "rewards": null,
           "overallPassRate": 86.4
-        },
-        {
-          "id": 2534985,
-          "previous_crime_id": null,
-          "name": "Break the Bank",
-          "difficulty": 8,
-          "status": "Planning",
-          "created_at": 1795867222,
-          "planning_at": 1795868582,
-          "executed_at": null,
-          "ready_at": 1796514725,
-          "expired_at": 1796473307,
-          "slots": [
-            {
-              "position": "Robber",
-              "position_info": {
-                "id": "P1",
-                "label": "Robber",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 1331,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3562619,
-                "joined_at": 1796255525,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 58
-            },
-            {
-              "position": "Muscle",
-              "position_info": {
-                "id": "P2",
-                "label": "Muscle #1",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 1331,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3913421,
-                "joined_at": 1796299902,
-                "progress": 96.39,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 49
-            },
-            {
-              "position": "Muscle",
-              "position_info": {
-                "id": "P3",
-                "label": "Muscle #2",
-                "number": 2
-              },
-              "item_requirement": {
-                "id": 1429,
-                "is_reusable": false,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3722358,
-                "joined_at": 1796080205,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 50
-            },
-            {
-              "position": "Thief",
-              "position_info": {
-                "id": "P4",
-                "label": "Thief #1",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 1331,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 3896093,
-                "joined_at": 1795868582,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 15
-            },
-            {
-              "position": "Muscle",
-              "position_info": {
-                "id": "P5",
-                "label": "Muscle #3",
-                "number": 3
-              },
-              "item_requirement": {
-                "id": 1331,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 2741991,
-                "joined_at": 1796299812,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 69
-            },
-            {
-              "position": "Thief",
-              "position_info": {
-                "id": "P6",
-                "label": "Thief #2",
-                "number": 2
-              },
-              "item_requirement": {
-                "id": 1331,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": null,
-                "id": 2939779,
-                "joined_at": 1796131419,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 58
-            }
-          ],
-          "rewards": null,
-          "overallPassRate": 58.2
         },
         {
           "id": 2534983,
@@ -1597,7 +1466,7 @@
                 "outcome": null,
                 "id": 4006094,
                 "joined_at": 1796295276,
-                "progress": 91.85,
+                "progress": 96.06,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 66
@@ -1774,7 +1643,7 @@
                 "outcome": null,
                 "id": 4433306,
                 "joined_at": 1796385842,
-                "progress": 46.77,
+                "progress": 50.97,
                 "item_outcome": null
               },
               "checkpoint_pass_rate": 84
@@ -1948,6 +1817,183 @@
     },
     "completedData": {
       "crimes": [
+        {
+          "id": 2534985,
+          "previous_crime_id": null,
+          "name": "Break the Bank",
+          "difficulty": 8,
+          "status": "Failure",
+          "created_at": 1795867222,
+          "planning_at": 1795868582,
+          "executed_at": 1796514788,
+          "ready_at": 1796514725,
+          "expired_at": 1796473307,
+          "slots": [
+            {
+              "position": "Robber",
+              "position_info": {
+                "id": "P1",
+                "label": "Robber",
+                "number": 1
+              },
+              "item_requirement": {
+                "id": 1331,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 3562619,
+                "joined_at": 1796255525,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1331,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                },
+                "outcome_duration": 169073
+              },
+              "checkpoint_pass_rate": 58
+            },
+            {
+              "position": "Muscle",
+              "position_info": {
+                "id": "P2",
+                "label": "Muscle #1",
+                "number": 1
+              },
+              "item_requirement": {
+                "id": 1331,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 3913421,
+                "joined_at": 1796299902,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1331,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                },
+                "outcome_duration": 146805
+              },
+              "checkpoint_pass_rate": 49
+            },
+            {
+              "position": "Muscle",
+              "position_info": {
+                "id": "P3",
+                "label": "Muscle #2",
+                "number": 2
+              },
+              "item_requirement": {
+                "id": 1429,
+                "is_reusable": false,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 3722358,
+                "joined_at": 1796080205,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1429,
+                  "item_uid": 16356372137,
+                  "outcome": "used"
+                },
+                "outcome_duration": 146755
+              },
+              "checkpoint_pass_rate": 50
+            },
+            {
+              "position": "Thief",
+              "position_info": {
+                "id": "P4",
+                "label": "Thief #1",
+                "number": 1
+              },
+              "item_requirement": {
+                "id": 1331,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 3896093,
+                "joined_at": 1795868582,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1331,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                },
+                "outcome_duration": 166106
+              },
+              "checkpoint_pass_rate": 15
+            },
+            {
+              "position": "Muscle",
+              "position_info": {
+                "id": "P5",
+                "label": "Muscle #3",
+                "number": 3
+              },
+              "item_requirement": {
+                "id": 1331,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 2741991,
+                "joined_at": 1796299812,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1331,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                },
+                "outcome_duration": 168044
+              },
+              "checkpoint_pass_rate": 69
+            },
+            {
+              "position": "Thief",
+              "position_info": {
+                "id": "P6",
+                "label": "Thief #2",
+                "number": 2
+              },
+              "item_requirement": {
+                "id": 1331,
+                "is_reusable": true,
+                "is_available": true
+              },
+              "user": {
+                "outcome": "Jailed",
+                "id": 2939779,
+                "joined_at": 1796131419,
+                "progress": 100,
+                "item_outcome": {
+                  "owned_by": "user",
+                  "item_id": 1331,
+                  "item_uid": 0,
+                  "outcome": "unused"
+                },
+                "outcome_duration": 153191
+              },
+              "checkpoint_pass_rate": 58
+            }
+          ],
+          "rewards": null
+        },
         {
           "id": 2506427,
           "previous_crime_id": null,
@@ -13508,108 +13554,6 @@
               "paid_at": 1792607438
             }
           }
-        },
-        {
-          "id": 2330003,
-          "previous_crime_id": null,
-          "name": "Best of the Lot",
-          "difficulty": 2,
-          "status": "Failure",
-          "created_at": 1792117956,
-          "planning_at": 1792123609,
-          "executed_at": 1792507869,
-          "ready_at": 1792490796,
-          "expired_at": 1792722756,
-          "slots": [
-            {
-              "position": "Picklock",
-              "position_info": {
-                "id": "P1",
-                "label": "Picklock",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 1203,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": "Hospitalized",
-                "id": 3163147,
-                "joined_at": 1792224306,
-                "progress": 100,
-                "item_outcome": {
-                  "owned_by": "user",
-                  "item_id": 1203,
-                  "item_uid": 0,
-                  "outcome": "unused"
-                },
-                "outcome_duration": 22859
-              },
-              "checkpoint_pass_rate": 95
-            },
-            {
-              "position": "Car Thief",
-              "position_info": {
-                "id": "P2",
-                "label": "Car Thief",
-                "number": 1
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": "Failed",
-                "id": 4247443,
-                "joined_at": 1792145217,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 87
-            },
-            {
-              "position": "Muscle",
-              "position_info": {
-                "id": "P3",
-                "label": "Muscle",
-                "number": 1
-              },
-              "item_requirement": null,
-              "user": {
-                "outcome": "Failed",
-                "id": 4304772,
-                "joined_at": 1792219405,
-                "progress": 100,
-                "item_outcome": null
-              },
-              "checkpoint_pass_rate": 63
-            },
-            {
-              "position": "Imitator",
-              "position_info": {
-                "id": "P4",
-                "label": "Imitator",
-                "number": 1
-              },
-              "item_requirement": {
-                "id": 1350,
-                "is_reusable": true,
-                "is_available": true
-              },
-              "user": {
-                "outcome": "Failed",
-                "id": 4431460,
-                "joined_at": 1792145196,
-                "progress": 100,
-                "item_outcome": {
-                  "owned_by": "user",
-                  "item_id": 1350,
-                  "item_uid": 0,
-                  "outcome": "unused"
-                }
-              },
-              "checkpoint_pass_rate": 78
-            }
-          ],
-          "rewards": null
         }
       ],
       "_metadata": {
@@ -13842,6 +13786,6 @@
       }
     }
   },
-  "savedAt": 1796511610,
-  "savedAtUTC": "Sat, 05 Dec 2026 23:00 TCT"
+  "savedAt": 1796515236,
+  "savedAtUTC": "Sun, 06 Dec 2026 00:00 TCT"
 }
