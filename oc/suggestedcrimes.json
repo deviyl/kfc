@@ -2,24 +2,8 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
-        {
-          "crimeId": 2534981,
-          "crimeName": "Market Forces",
-          "difficulty": 3,
-          "filledCount": 1,
-          "roles": [
-            {
-              "roleLabel": "Negotiator",
-              "passRate": 73,
-              "requiredRate": 70,
-              "weight": 27.22899702,
-              "margin": 3
-            }
-          ],
-          "topMargin": 3
-        },
         {
           "crimeId": 2568468,
           "crimeName": "Gaslight the Way",
@@ -119,7 +103,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
         {
           "crimeId": 2575174,
@@ -132,13 +116,6 @@
               "passRate": 68,
               "requiredRate": 65,
               "weight": 10.84876785,
-              "margin": 3
-            },
-            {
-              "roleLabel": "Picklock #2",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": 2.873753178,
               "margin": 3
             },
             {
@@ -291,7 +268,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
         {
           "crimeId": 2566899,
@@ -347,22 +324,6 @@
           "topMargin": 12
         },
         {
-          "crimeId": 2557866,
-          "crimeName": "Plucking the Lotus Petal",
-          "difficulty": 4,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Robber #2",
-              "passRate": 87,
-              "requiredRate": 70,
-              "weight": 23.680942608167083,
-              "margin": 17
-            }
-          ],
-          "topMargin": 17
-        },
-        {
           "crimeId": 2557867,
           "crimeName": "Gaslight the Way",
           "difficulty": 3,
@@ -382,7 +343,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -469,7 +430,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -535,7 +496,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -601,10 +562,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796666403,
+      "checkedAt": 1796670003,
       "suggestions": []
     }
   },
-  "generatedAt": 1796666405,
-  "generatedAtUTC": "Mon, 07 Dec 2026 18:00 TCT"
+  "generatedAt": 1796670005,
+  "generatedAtUTC": "Mon, 07 Dec 2026 19:00 TCT"
 }
