@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -11,13 +11,6 @@
           "filledCount": 1,
           "roles": [
             {
-              "roleLabel": "Muscle",
-              "passRate": 77,
-              "requiredRate": 70,
-              "weight": 22.54604208,
-              "margin": 7
-            },
-            {
               "roleLabel": "Negotiator",
               "passRate": 73,
               "requiredRate": 70,
@@ -25,7 +18,7 @@
               "margin": 3
             }
           ],
-          "topMargin": 7
+          "topMargin": 3
         },
         {
           "crimeId": 2568468,
@@ -126,7 +119,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": [
         {
           "crimeId": 2575174,
@@ -296,9 +289,100 @@
         }
       ]
     },
+    "3913421": {
+      "name": "Wolfylein",
+      "checkedAt": 1796666403,
+      "suggestions": [
+        {
+          "crimeId": 2566899,
+          "crimeName": "Sneaky Git Grab",
+          "difficulty": 6,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Hacker",
+              "passRate": 69,
+              "requiredRate": 65,
+              "weight": 14.481791981545502,
+              "margin": 4
+            },
+            {
+              "roleLabel": "Imitator",
+              "passRate": 66,
+              "requiredRate": 65,
+              "weight": 17.539756110007634,
+              "margin": 1
+            }
+          ],
+          "topMargin": 4
+        },
+        {
+          "crimeId": 2566901,
+          "crimeName": "Honey Trap",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Muscle #1",
+              "passRate": 82,
+              "requiredRate": 70,
+              "weight": 30.86556191,
+              "margin": 12
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 77,
+              "requiredRate": 70,
+              "weight": 26.98428598,
+              "margin": 7
+            },
+            {
+              "roleLabel": "Muscle #2",
+              "passRate": 82,
+              "requiredRate": 75,
+              "weight": 42.15015211,
+              "margin": 7
+            }
+          ],
+          "topMargin": 12
+        },
+        {
+          "crimeId": 2557866,
+          "crimeName": "Plucking the Lotus Petal",
+          "difficulty": 4,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Robber #2",
+              "passRate": 87,
+              "requiredRate": 70,
+              "weight": 23.680942608167083,
+              "margin": 17
+            }
+          ],
+          "topMargin": 17
+        },
+        {
+          "crimeId": 2557867,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Looter #2",
+              "passRate": 92,
+              "requiredRate": 65,
+              "weight": -0.0003562738035,
+              "margin": 27
+            }
+          ],
+          "topMargin": 27
+        }
+      ]
+    },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -345,29 +429,6 @@
           "topMargin": 18
         },
         {
-          "crimeId": 2545886,
-          "crimeName": "Snow Blind",
-          "difficulty": 4,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Muscle #1",
-              "passRate": 76,
-              "requiredRate": 65,
-              "weight": 8.512932288,
-              "margin": 11
-            },
-            {
-              "roleLabel": "Muscle #2",
-              "passRate": 76,
-              "requiredRate": 65,
-              "weight": 8.512771845,
-              "margin": 11
-            }
-          ],
-          "topMargin": 11
-        },
-        {
           "crimeId": 2571752,
           "crimeName": "Market Forces",
           "difficulty": 3,
@@ -408,7 +469,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -474,7 +535,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -540,10 +601,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796662803,
+      "checkedAt": 1796666403,
       "suggestions": []
     }
   },
-  "generatedAt": 1796662805,
-  "generatedAtUTC": "Mon, 07 Dec 2026 17:00 TCT"
+  "generatedAt": 1796666405,
+  "generatedAtUTC": "Mon, 07 Dec 2026 18:00 TCT"
 }
