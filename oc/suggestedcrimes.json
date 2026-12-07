@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": [
         {
           "crimeId": 2534981,
@@ -10,13 +10,6 @@
           "difficulty": 3,
           "filledCount": 1,
           "roles": [
-            {
-              "roleLabel": "Lookout",
-              "passRate": 78,
-              "requiredRate": 65,
-              "weight": 16.36647471,
-              "margin": 13
-            },
             {
               "roleLabel": "Muscle",
               "passRate": 77,
@@ -39,7 +32,7 @@
               "margin": 3
             }
           ],
-          "topMargin": 13
+          "topMargin": 7
         },
         {
           "crimeId": 2568468,
@@ -147,7 +140,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": [
         {
           "crimeId": 2575174,
@@ -174,13 +167,6 @@
               "passRate": 67,
               "requiredRate": 65,
               "weight": 12.05662038,
-              "margin": 2
-            },
-            {
-              "roleLabel": "Bomber",
-              "passRate": 67,
-              "requiredRate": 65,
-              "weight": 15.61710346,
               "margin": 2
             }
           ],
@@ -340,7 +326,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -450,7 +436,7 @@
     },
     "4539663": {
       "name": "lilypadprincess",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -516,7 +502,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -582,10 +568,10 @@
     },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796641203,
+      "checkedAt": 1796644804,
       "suggestions": []
     }
   },
-  "generatedAt": 1796641204,
-  "generatedAtUTC": "Mon, 07 Dec 2026 11:00 TCT"
+  "generatedAt": 1796644805,
+  "generatedAtUTC": "Mon, 07 Dec 2026 12:00 TCT"
 }
