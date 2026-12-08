@@ -2,7 +2,7 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1796684404,
+      "checkedAt": 1796688039,
       "suggestions": [
         {
           "crimeId": 2568468,
@@ -103,7 +103,7 @@
     },
     "3722358": {
       "name": "Deviyl",
-      "checkedAt": 1796684404,
+      "checkedAt": 1796688039,
       "suggestions": [
         {
           "crimeId": 2575174,
@@ -214,13 +214,6 @@
               "requiredRate": 70,
               "weight": 27.10752487,
               "margin": 22
-            },
-            {
-              "roleLabel": "Car Thief",
-              "passRate": 91,
-              "requiredRate": 75,
-              "weight": 50.89511253,
-              "margin": 16
             }
           ],
           "topMargin": 28
@@ -229,7 +222,7 @@
     },
     "3913421": {
       "name": "Wolfylein",
-      "checkedAt": 1796684404,
+      "checkedAt": 1796688039,
       "suggestions": [
         {
           "crimeId": 2566899,
@@ -297,7 +290,7 @@
     },
     "4196596": {
       "name": "DaRuckus",
-      "checkedAt": 1796684404,
+      "checkedAt": 1796688039,
       "suggestions": [
         {
           "crimeId": 2556756,
@@ -382,144 +375,12 @@
         }
       ]
     },
-    "4539663": {
-      "name": "lilypadprincess",
-      "checkedAt": 1796684404,
-      "suggestions": [
-        {
-          "crimeId": 2568468,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 3
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 3
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 3
-            }
-          ],
-          "topMargin": 3
-        },
-        {
-          "crimeId": 2568467,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 3
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 3
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 68,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 3
-            }
-          ],
-          "topMargin": 3
-        }
-      ]
-    },
-    "4541781": {
-      "name": "FaeBreaker",
-      "checkedAt": 1796684404,
-      "suggestions": [
-        {
-          "crimeId": 2568468,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 1
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 1
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 1
-            }
-          ],
-          "topMargin": 1
-        },
-        {
-          "crimeId": 2568467,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 1
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 1
-            },
-            {
-              "roleLabel": "Looter #3",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": 12.42374256,
-              "margin": 1
-            }
-          ],
-          "topMargin": 1
-        }
-      ]
-    },
     "4564957": {
       "name": "Ki-Ou",
-      "checkedAt": 1796684404,
+      "checkedAt": 1796688039,
       "suggestions": []
     }
   },
-  "generatedAt": 1796684405,
-  "generatedAtUTC": "Mon, 07 Dec 2026 23:00 TCT"
+  "generatedAt": 1796688059,
+  "generatedAtUTC": "Tue, 08 Dec 2026 00:00 TCT"
 }
