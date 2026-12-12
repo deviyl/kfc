@@ -258,7 +258,7 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1797063338,
+      "checkedAt": 1797104459,
       "suggestions": [
         {
           "crimeId": 2594862,
@@ -319,29 +319,6 @@
             }
           ],
           "topMargin": 12
-        },
-        {
-          "crimeId": 2571752,
-          "crimeName": "Market Forces",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Lookout",
-              "passRate": 85,
-              "requiredRate": 65,
-              "weight": 16.36647471,
-              "margin": 20
-            },
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 83,
-              "requiredRate": 70,
-              "weight": 29.4020952,
-              "margin": 13
-            }
-          ],
-          "topMargin": 20
         },
         {
           "crimeId": 2594861,
@@ -416,6 +393,29 @@
             }
           ],
           "topMargin": 17
+        },
+        {
+          "crimeId": 2571752,
+          "crimeName": "Market Forces",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Muscle",
+              "passRate": 85,
+              "requiredRate": 70,
+              "weight": 22.54604208,
+              "margin": 15
+            },
+            {
+              "roleLabel": "Enforcer",
+              "passRate": 83,
+              "requiredRate": 70,
+              "weight": 29.4020952,
+              "margin": 13
+            }
+          ],
+          "topMargin": 15
         }
       ]
     },
@@ -513,6 +513,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1797063341,
-  "generatedAtUTC": "Sat, 12 Dec 2026 08:15 TCT"
+  "generatedAt": 1797104460,
+  "generatedAtUTC": "Sat, 12 Dec 2026 19:41 TCT"
 }
