@@ -406,7 +406,7 @@
     },
     "4541781": {
       "name": "FaeBreaker",
-      "checkedAt": 1796864093,
+      "checkedAt": 1797058135,
       "suggestions": [
         {
           "crimeId": 2568467,
@@ -416,27 +416,20 @@
           "roles": [
             {
               "roleLabel": "Looter #1",
-              "passRate": 66,
+              "passRate": 67,
               "requiredRate": 65,
               "weight": 9.394999578,
-              "margin": 1
-            },
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 66,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 1
+              "margin": 2
             },
             {
               "roleLabel": "Looter #3",
-              "passRate": 66,
+              "passRate": 67,
               "requiredRate": 65,
               "weight": 12.42374256,
-              "margin": 1
+              "margin": 2
             }
           ],
-          "topMargin": 1
+          "topMargin": 2
         }
       ]
     },
@@ -446,6 +439,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1796889385,
-  "generatedAtUTC": "Thu, 10 Dec 2026 07:56 TCT"
+  "generatedAt": 1797058137,
+  "generatedAtUTC": "Sat, 12 Dec 2026 06:48 TCT"
 }
