@@ -258,7 +258,7 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1797104459,
+      "checkedAt": 1797162621,
       "suggestions": [
         {
           "crimeId": 2594862,
@@ -268,10 +268,10 @@
           "roles": [
             {
               "roleLabel": "Robber #1",
-              "passRate": 78,
+              "passRate": 79,
               "requiredRate": 65,
               "weight": 14.027682053942709,
-              "margin": 13
+              "margin": 14
             },
             {
               "roleLabel": "Hustler",
@@ -282,10 +282,10 @@
             },
             {
               "roleLabel": "Robber #2",
-              "passRate": 78,
+              "passRate": 79,
               "requiredRate": 70,
               "weight": 23.680942608167083,
-              "margin": 8
+              "margin": 9
             },
             {
               "roleLabel": "Muscle",
@@ -295,7 +295,7 @@
               "margin": 5
             }
           ],
-          "topMargin": 13
+          "topMargin": 14
         },
         {
           "crimeId": 2600653,
@@ -513,6 +513,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1797104460,
-  "generatedAtUTC": "Sat, 12 Dec 2026 19:41 TCT"
+  "generatedAt": 1797162622,
+  "generatedAtUTC": "Sun, 13 Dec 2026 11:50 TCT"
 }
