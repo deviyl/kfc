@@ -258,7 +258,7 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1797162621,
+      "checkedAt": 1797248419,
       "suggestions": [
         {
           "crimeId": 2594862,
@@ -298,29 +298,6 @@
           "topMargin": 14
         },
         {
-          "crimeId": 2600653,
-          "crimeName": "Snow Blind",
-          "difficulty": 4,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Muscle #1",
-              "passRate": 77,
-              "requiredRate": 65,
-              "weight": 8.512932288,
-              "margin": 12
-            },
-            {
-              "roleLabel": "Muscle #2",
-              "passRate": 77,
-              "requiredRate": 65,
-              "weight": 8.512771845,
-              "margin": 12
-            }
-          ],
-          "topMargin": 12
-        },
-        {
           "crimeId": 2594861,
           "crimeName": "Smoke and Wing Mirrors",
           "difficulty": 3,
@@ -328,24 +305,24 @@
           "roles": [
             {
               "roleLabel": "Hustler #1",
-              "passRate": 82,
+              "passRate": 83,
               "requiredRate": 65,
               "weight": 9.000400474,
-              "margin": 17
+              "margin": 18
             },
             {
               "roleLabel": "Hustler #2",
-              "passRate": 82,
+              "passRate": 83,
               "requiredRate": 65,
               "weight": 12.99696212,
-              "margin": 17
+              "margin": 18
             },
             {
               "roleLabel": "Imitator",
-              "passRate": 83,
+              "passRate": 84,
               "requiredRate": 70,
               "weight": 27.10752487,
-              "margin": 13
+              "margin": 14
             },
             {
               "roleLabel": "Car Thief",
@@ -355,7 +332,7 @@
               "margin": 7
             }
           ],
-          "topMargin": 17
+          "topMargin": 18
         },
         {
           "crimeId": 2584892,
@@ -365,24 +342,24 @@
           "roles": [
             {
               "roleLabel": "Hustler #1",
-              "passRate": 82,
+              "passRate": 83,
               "requiredRate": 65,
               "weight": 9.000400474,
-              "margin": 17
+              "margin": 18
             },
             {
               "roleLabel": "Hustler #2",
-              "passRate": 82,
+              "passRate": 83,
               "requiredRate": 65,
               "weight": 12.99696212,
-              "margin": 17
+              "margin": 18
             },
             {
               "roleLabel": "Imitator",
-              "passRate": 83,
+              "passRate": 84,
               "requiredRate": 70,
               "weight": 27.10752487,
-              "margin": 13
+              "margin": 14
             },
             {
               "roleLabel": "Car Thief",
@@ -392,30 +369,7 @@
               "margin": 7
             }
           ],
-          "topMargin": 17
-        },
-        {
-          "crimeId": 2571752,
-          "crimeName": "Market Forces",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Muscle",
-              "passRate": 85,
-              "requiredRate": 70,
-              "weight": 22.54604208,
-              "margin": 15
-            },
-            {
-              "roleLabel": "Enforcer",
-              "passRate": 83,
-              "requiredRate": 70,
-              "weight": 29.4020952,
-              "margin": 13
-            }
-          ],
-          "topMargin": 15
+          "topMargin": 18
         }
       ]
     },
@@ -513,6 +467,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1797162622,
-  "generatedAtUTC": "Sun, 13 Dec 2026 11:50 TCT"
+  "generatedAt": 1797248420,
+  "generatedAtUTC": "Mon, 14 Dec 2026 11:40 TCT"
 }
