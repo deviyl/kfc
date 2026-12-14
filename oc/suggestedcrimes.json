@@ -258,7 +258,7 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1797278214,
+      "checkedAt": 1797291262,
       "suggestions": [
         {
           "crimeId": 2594862,
@@ -353,13 +353,6 @@
               "requiredRate": 70,
               "weight": 27.10752487,
               "margin": 14
-            },
-            {
-              "roleLabel": "Car Thief",
-              "passRate": 82,
-              "requiredRate": 75,
-              "weight": 50.89511253,
-              "margin": 7
             }
           ],
           "topMargin": 18
@@ -460,6 +453,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1797278216,
-  "generatedAtUTC": "Mon, 14 Dec 2026 19:56 TCT"
+  "generatedAt": 1797291263,
+  "generatedAtUTC": "Mon, 14 Dec 2026 23:34 TCT"
 }
