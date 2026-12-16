@@ -258,8 +258,24 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1797335170,
+      "checkedAt": 1797449629,
       "suggestions": [
+        {
+          "crimeId": 2623467,
+          "crimeName": "Counter Offer",
+          "difficulty": 5,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Looter",
+              "passRate": 70,
+              "requiredRate": 65,
+              "weight": 6.998750427,
+              "margin": 5
+            }
+          ],
+          "topMargin": 5
+        },
         {
           "crimeId": 2594862,
           "crimeName": "Plucking the Lotus Petal",
@@ -453,6 +469,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1797335172,
-  "generatedAtUTC": "Tue, 15 Dec 2026 11:46 TCT"
+  "generatedAt": 1797449630,
+  "generatedAtUTC": "Wed, 16 Dec 2026 19:33 TCT"
 }
