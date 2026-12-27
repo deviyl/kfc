@@ -200,7 +200,7 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1798280465,
+      "checkedAt": 1798360621,
       "suggestions": [
         {
           "crimeId": 2640997,
@@ -208,13 +208,6 @@
           "difficulty": 3,
           "filledCount": 0,
           "roles": [
-            {
-              "roleLabel": "Looter #1",
-              "passRate": 88,
-              "requiredRate": 65,
-              "weight": 9.394999578,
-              "margin": 23
-            },
             {
               "roleLabel": "Looter #2",
               "passRate": 88,
@@ -238,6 +231,117 @@
             }
           ],
           "topMargin": 23
+        },
+        {
+          "crimeId": 2669786,
+          "crimeName": "Smoke and Wing Mirrors",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Hustler #1",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 9.000400474,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Hustler #2",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 12.99696212,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Imitator",
+              "passRate": 84,
+              "requiredRate": 70,
+              "weight": 27.10752487,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 83,
+              "requiredRate": 75,
+              "weight": 50.89511253,
+              "margin": 8
+            }
+          ],
+          "topMargin": 18
+        },
+        {
+          "crimeId": 2669785,
+          "crimeName": "Smoke and Wing Mirrors",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Hustler #1",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 9.000400474,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Hustler #2",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 12.99696212,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Imitator",
+              "passRate": 84,
+              "requiredRate": 70,
+              "weight": 27.10752487,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 83,
+              "requiredRate": 75,
+              "weight": 50.89511253,
+              "margin": 8
+            }
+          ],
+          "topMargin": 18
+        },
+        {
+          "crimeId": 2669784,
+          "crimeName": "Smoke and Wing Mirrors",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Hustler #1",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 9.000400474,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Hustler #2",
+              "passRate": 83,
+              "requiredRate": 65,
+              "weight": 12.99696212,
+              "margin": 18
+            },
+            {
+              "roleLabel": "Imitator",
+              "passRate": 84,
+              "requiredRate": 70,
+              "weight": 27.10752487,
+              "margin": 14
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 83,
+              "requiredRate": 75,
+              "weight": 50.89511253,
+              "margin": 8
+            }
+          ],
+          "topMargin": 18
         }
       ]
     },
@@ -311,6 +415,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1798280466,
-  "generatedAtUTC": "Sat, 26 Dec 2026 10:21 TCT"
+  "generatedAt": 1798360622,
+  "generatedAtUTC": "Sun, 27 Dec 2026 08:37 TCT"
 }
