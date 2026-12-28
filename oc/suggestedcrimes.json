@@ -200,38 +200,8 @@
     },
     "4196596": {
       "name": "Ruckus_Maximus",
-      "checkedAt": 1798371848,
+      "checkedAt": 1798462206,
       "suggestions": [
-        {
-          "crimeId": 2640997,
-          "crimeName": "Gaslight the Way",
-          "difficulty": 3,
-          "filledCount": 0,
-          "roles": [
-            {
-              "roleLabel": "Looter #2",
-              "passRate": 88,
-              "requiredRate": 65,
-              "weight": -0.0003562738035,
-              "margin": 23
-            },
-            {
-              "roleLabel": "Imitator #2",
-              "passRate": 85,
-              "requiredRate": 70,
-              "weight": 27.46467248,
-              "margin": 15
-            },
-            {
-              "roleLabel": "Imitator #3",
-              "passRate": 85,
-              "requiredRate": 75,
-              "weight": 41.32194207,
-              "margin": 10
-            }
-          ],
-          "topMargin": 23
-        },
         {
           "crimeId": 2669786,
           "crimeName": "Smoke and Wing Mirrors",
@@ -342,6 +312,22 @@
             }
           ],
           "topMargin": 18
+        },
+        {
+          "crimeId": 2640997,
+          "crimeName": "Gaslight the Way",
+          "difficulty": 3,
+          "filledCount": 0,
+          "roles": [
+            {
+              "roleLabel": "Imitator #3",
+              "passRate": 86,
+              "requiredRate": 75,
+              "weight": 41.32194207,
+              "margin": 11
+            }
+          ],
+          "topMargin": 11
         }
       ]
     },
@@ -415,6 +401,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1798371849,
-  "generatedAtUTC": "Sun, 27 Dec 2026 11:44 TCT"
+  "generatedAt": 1798462206,
+  "generatedAtUTC": "Mon, 28 Dec 2026 12:50 TCT"
 }
