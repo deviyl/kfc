@@ -2,37 +2,44 @@
   "users": {
     "3618740": {
       "name": "Jon_M",
-      "checkedAt": 1798121987,
+      "checkedAt": 1798616909,
       "suggestions": [
         {
-          "crimeId": 2658480,
-          "crimeName": "Stage Fright",
-          "difficulty": 4,
+          "crimeId": 2686546,
+          "crimeName": "Smoke and Wing Mirrors",
+          "difficulty": 3,
           "filledCount": 0,
           "roles": [
             {
-              "roleLabel": "Muscle #3",
-              "passRate": 73,
+              "roleLabel": "Hustler #1",
+              "passRate": 79,
               "requiredRate": 65,
-              "weight": 9.165081208,
-              "margin": 8
+              "weight": 9.000400474,
+              "margin": 14
             },
             {
-              "roleLabel": "Enforcer",
-              "passRate": 71,
+              "roleLabel": "Hustler #2",
+              "passRate": 79,
               "requiredRate": 65,
-              "weight": 15.67090339,
-              "margin": 6
+              "weight": 12.99696212,
+              "margin": 14
             },
             {
-              "roleLabel": "Muscle #1",
-              "passRate": 73,
+              "roleLabel": "Imitator",
+              "passRate": 80,
               "requiredRate": 70,
-              "weight": 20.01365691,
-              "margin": 3
+              "weight": 27.10752487,
+              "margin": 10
+            },
+            {
+              "roleLabel": "Car Thief",
+              "passRate": 79,
+              "requiredRate": 75,
+              "weight": 50.89511253,
+              "margin": 4
             }
           ],
-          "topMargin": 8
+          "topMargin": 14
         }
       ]
     },
@@ -401,6 +408,6 @@
       "suggestions": []
     }
   },
-  "generatedAt": 1798462206,
-  "generatedAtUTC": "Mon, 28 Dec 2026 12:50 TCT"
+  "generatedAt": 1798616910,
+  "generatedAtUTC": "Wed, 30 Dec 2026 07:48 TCT"
 }
